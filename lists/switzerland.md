@@ -1,8 +1,8 @@
 # Internships in Switzerland
 
-[← All countries](../README.md) · Updated 24 December 2026 · 48 roles posted in the last 30 days
+[← All countries](../README.md) · Updated 25 December 2026 · 49 roles posted in the last 30 days
 
-## Internships (47)
+## Internships (48)
 
 | Company | Role | Where | Posted |
 |---|---|---|---|
@@ -31,6 +31,7 @@
 | Harmattan Ai | [Research Engineer Intern - Swarm Mission Planning](https://jobs.ashbyhq.com/harmattan-ai/da59ca32-d682-4797-9f55-97e772b1cb4b) | Lausanne +1 | 15 Dec |
 | Climeworks | [Intern in Carbon dioxide removals (CDR) verification (80-100%)](https://climeworks.recruitee.com/o/intern-in-carbon-dioxide-removals-cdr-verification-80-100) | Zurich | 14 Dec |
 | Hôpitaux Universitaires de Genève | [Stage de Master - Contribution à la conception et à la mise en place d'une GED SharePoint - 80%](https://jobs.smartrecruiters.com/HUG/744000166940617) | Genève | 14 Dec |
+| Kolmar Group AG | [Internship Administration (up to 6 months)](https://kolmargroup.jobs.personio.com/job/2933730) | Zug | 14 Dec |
 | Hôpitaux Universitaires de Genève | [Stage en ingénierie des flux et des organisations – 100%](https://jobs.smartrecruiters.com/HUG/744000166434552) | Genève | 10 Dec |
 | Nexthink | [Reception &amp; Workplace Experience Intern (Current students or FreshGrads only)](https://jobs.smartrecruiters.com/Nexthink/744000166222695) | Lausanne | 9 Dec |
 | Swiss Medical Network | [Praktikant/in Marketing &amp; Kommunikation](https://jobs.smartrecruiters.com/SwissMedicalNetwork1/744000166232168) | Zürich | 9 Dec |

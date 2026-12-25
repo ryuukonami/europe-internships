@@ -1,8 +1,8 @@
 # Internships in Italy
 
-[← All countries](../README.md) · Updated 24 December 2026 · 50 roles posted in the last 30 days
+[← All countries](../README.md) · Updated 25 December 2026 · 51 roles posted in the last 30 days
 
-## Internships (50)
+## Internships (51)
 
 | Company | Role | Where | Posted |
 |---|---|---|---|
@@ -17,6 +17,7 @@
 | SANTAGOSTINO | [Customer Satisfaction Intern](https://carriere.santagostino.it/jobs/8933740-customer-satisfaction-intern) | Milano | 22 Dec |
 | Statkraft | [Downstream Origination Support Intern](https://jobs.smartrecruiters.com/Statkraft1/744000168482579) | Milan | 22 Dec |
 | TARGET ITALIA | [Field Marketing Internship](https://targetitalia.teamtailor.com/jobs/8936747-field-marketing-internship) | Milano | 22 Dec |
+| Eatable Adventures Italy SRL | [Innovation &amp; Entrepreneurship Intern (Verona)](https://eatable-adventures.jobs.personio.com/job/2945919) | Verona | 21 Dec |
 | Kiabi | [STAGE EXTRACURRICULARE KIABI ARESE](https://jobs.smartrecruiters.com/KIABI/744000168274519) | Arese | 21 Dec |
 | QuiCare | [Junior HR &amp; Talent Acquisition Specialist (stage)](https://apply.workable.com/j/4BA2FBAC7E) | Rome | 21 Dec |
 | SANTAGOSTINO | [Accounting Internship](https://carriere.santagostino.it/jobs/8919857-accounting-internship) | Milano | 21 Dec |

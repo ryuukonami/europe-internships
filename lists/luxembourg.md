@@ -1,6 +1,6 @@
 # Internships in Luxembourg
 
-[← All countries](../README.md) · Updated 24 December 2026 · 4 roles posted in the last 30 days
+[← All countries](../README.md) · Updated 25 December 2026 · 4 roles posted in the last 30 days
 
 ## Internships (3)
 

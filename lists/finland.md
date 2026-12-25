@@ -1,6 +1,6 @@
 # Internships in Finland
 
-[← All countries](../README.md) · Updated 24 December 2026 · 3 roles posted in the last 30 days
+[← All countries](../README.md) · Updated 25 December 2026 · 3 roles posted in the last 30 days
 
 ## Internships (3)
 

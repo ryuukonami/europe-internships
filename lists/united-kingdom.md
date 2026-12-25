@@ -1,8 +1,8 @@
 # Internships in the United Kingdom
 
-[← All countries](../README.md) · Updated 24 December 2026 · 51 roles posted in the last 30 days
+[← All countries](../README.md) · Updated 25 December 2026 · 53 roles posted in the last 30 days
 
-## Internships (50)
+## Internships (52)
 
 | Company | Role | Where | Posted |
 |---|---|---|---|
@@ -15,6 +15,8 @@
 | LegalAndGeneral | [Intern - Finance - London - 2027](https://jobs.smartrecruiters.com/LegalAndGeneral/744000168522950) | London | 22 Dec |
 | Niantic Spatial | [PhD R&amp;D Intern](https://jobs.ashbyhq.com/niantic-spatial/ac1a9c83-9794-4247-9502-a4b04c394b0f) | London | 22 Dec |
 | Financial Times | [FT Operations Intern (6 month, starting January 2027)](https://job-boards.eu.greenhouse.io/financialtimes33/jobs/5083242101) | United Kingdom | 21 Dec |
+| Thermulon | [Chemical Engineering Intern - Year 2/3 Student (12-Month Placement)](https://apply.workable.com/j/8DBF02699B) | London | 21 Dec |
+| Thermulon | [Chemistry Intern - Year 2/3 Student (12-Month Placement)](https://apply.workable.com/j/62004A5108) | London | 18 Dec |
 | Bosch Group | [Undergraduate Placement Year 2027 – Customer Logistics Internship](https://jobs.smartrecruiters.com/BoschGroup/744000167624239) | Worcester | 17 Dec |
 | Man Group | [2027 Systematic Quant Researcher Internship (6-Month Off-Cycle)](https://job-boards.eu.greenhouse.io/mangroup/jobs/5082551101) | London | 17 Dec |
 | AlixPartners | [Eight Week MBA Internship - London 2027](https://www.alixpartners.com/careers/8226901003?gh_jid=8226901003) | London | 16 Dec |

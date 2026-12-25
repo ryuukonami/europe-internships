@@ -1,8 +1,8 @@
 # Internships in Germany
 
-[← All countries](../README.md) · Updated 24 December 2026 · 713 roles posted in the last 30 days
+[← All countries](../README.md) · Updated 25 December 2026 · 739 roles posted in the last 30 days
 
-## Internships (322)
+## Internships (328)
 
 | Company | Role | Where | Posted |
 |---|---|---|---|
@@ -17,7 +17,11 @@
 | Neura Robotics Gmbh | [Data Operator Intern (Teleops) (Mensch)](https://jobs.ashbyhq.com/neura-robotics-gmbh/0e364b4c-7740-4602-9f33-9c540b12cd9d) | Frankfurt am Main +1 | 23 Dec |
 | Neura Robotics Gmbh | [Data Operator Intern (Teleops)(human)](https://jobs.ashbyhq.com/neura-robotics-gmbh/e48ace63-4248-4add-a2ed-68aa3cf42232) | Frankfurt am Main +1 | 23 Dec |
 | Ramboll | [Pflichtpraktikum (m/w/d) (Vollzeit) für den Bereich Verkehrsinfrastruktur (ÖPNV)](https://jobs.smartrecruiters.com/Ramboll3/744000168739766) | Karlsruhe | 23 Dec |
+| Tandem | [Creative Production Intern, Social Media](https://tandem.jobs.personio.com/job/2949372) | Berlin | 23 Dec |
+| TRUSTEQ GmbH | [AI Engineer Intern (m/w/d)](https://trusteq-gmbh.jobs.personio.de/job/2948781) | München | 23 Dec |
+| TRUSTEQ GmbH | [AI Strategy Intern (m/w/d)](https://trusteq-gmbh.jobs.personio.de/job/2948788) | München | 23 Dec |
 | Yepoda | [Trade Marketing Intern (m/f/d)](https://jobs.ashbyhq.com/yepoda/afddd5bb-f220-4e37-914a-b79f0d172ad5) | Berlin | 23 Dec |
+| Aeyde | [Merchandising Intern (f/m/d) - March 2027](https://aeyde.jobs.personio.de/job/2947206) | Berlin | 22 Dec |
 | Arvana GmbH | [Growth Intern (m/w/d)](https://arvana.jobs.personio.com/job/2946859) | Berlin +1 | 22 Dec |
 | Aumovio | [Praktikum - HR (International HR, Arbeitsrecht &amp; Personalmanagement)](https://jobs.smartrecruiters.com/Aumovio/744000168465509) | Regensburg | 22 Dec |
 | Bosch Group | [Mandatory Internship in Product Management and Digital Strategy](https://jobs.smartrecruiters.com/BoschGroup/744000168496043) | München | 22 Dec |
@@ -220,6 +224,7 @@
 | Bosch Group | [Praktikum Controlling mit Fokus auf Digitalisierung, Price Management &amp; KI](https://jobs.smartrecruiters.com/BoschGroup/744000166695759) | Karlsruhe | 11 Dec |
 | Enpal | [Praktikant:in (w/m/d) - für Integration und Deutschsprachlehre](https://jobs.ashbyhq.com/enpal/cbcd1fa5-d2ea-4e84-bec1-e76f9eef7a2e) | Berlin | 11 Dec |
 | Lio | [User Adoption &amp; Product Communication Intern (all genders)](https://jobs.ashbyhq.com/lio/9b0af6df-d576-4370-ba51-72fe802210df) | Munich Office | 11 Dec |
+| Merantix Fund Management GmbH | [Founders Associate Intern](https://merantix.jobs.personio.de/job/2931816) | Berlin | 11 Dec |
 | Neura Robotics Gmbh | [Supply Chain Operations Intern (human)](https://jobs.ashbyhq.com/neura-robotics-gmbh/78c7685c-6006-44d9-8dad-7873962dda56) | Metzingen / Riederich | 11 Dec |
 | Neura Robotics Gmbh | [Supply Chain Operations Intern (Mensch)](https://jobs.ashbyhq.com/neura-robotics-gmbh/3080889a-e456-45ae-82ad-6aac0525ce12) | Metzingen / Riederich | 11 Dec |
 | ProjectTogether gGmbH | [Social Media und Communications Praktikant:in bei Re:Form (d/m/w)](https://projecttogether-ggmbh.jobs.personio.de/job/2931497) | Berlin | 11 Dec |
@@ -246,6 +251,7 @@
 | C1 Green Chemicals Ag | [Master's Thesis / Internship – Automated Process Synthesis (f/m/d)](https://c1-green-chemicals-ag.jobs.personio.com/job/2927610) | Berlin | 9 Dec |
 | KOSTAL Group | [Masterarbeit mit vorgeschaltetem Praktikum im Bereich DevOps / Toolentwicklung](https://jobs.smartrecruiters.com/KOSTALGroup/744000166229961) | Dortmund | 9 Dec |
 | Planet A Foods GmbH | [Food Scientist Intern (f/m/d)](https://planetafoods.jobs.personio.de/job/2927463) | Munich | 9 Dec |
+| Proxity GmbH | [Intern (m/f/d) Transactions - Real Estate Logistics](https://proxity-gmbh.jobs.personio.com/job/2927367) | Frankfurt am Main | 9 Dec |
 | Ramboll | [Praktikant als Studierende(r) (m/w/d) mit Schwerpunkt Logistik/Seeverkehr](https://jobs.smartrecruiters.com/Ramboll3/744000166290769) | Rostock +2 | 9 Dec |
 | Rocket Factory Augsburg AG | [Intern (f/m/d) Flight Termination System Test and Hardware](https://job-boards.eu.greenhouse.io/rocketfactoryaugsburgag/jobs/5073574101) | Augsburg | 9 Dec |
 | Rocket Factory Augsburg AG | [Intern Range Tracking and Autonomous Flight Safety (m/f/d)](https://job-boards.eu.greenhouse.io/rocketfactoryaugsburgag/jobs/5073650101) | Augsburg | 9 Dec |
@@ -329,7 +335,7 @@
 | Talentspring Academy Group GmbH | [Praktikant:in (m/w/d) Vertrieb &amp; Partnerakquise](https://talentspring-academy.jobs.personio.com/job/2905899) | Berlin | 25 Nov |
 | The Nunatak Group GmbH | [Internship Human Resources](https://nunatak.jobs.personio.de/job/2905920) | München | 25 Nov |
 
-## Working student jobs (391)
+## Working student jobs (411)
 
 | Company | Role | Where | Posted |
 |---|---|---|---|
@@ -347,6 +353,9 @@
 | SAP IT Business Systeme | [Working Student (f/m/d) - Industry AI Product Strategy](https://jobs.smartrecruiters.com/SAPITBusinessSysteme/744000168754808) | Walldorf | 23 Dec |
 | SAP IT Business Systeme | [Working Student (f/m/d) – Customer Experience &amp; Demand Generation](https://jobs.smartrecruiters.com/SAPITBusinessSysteme/744000168713598) | Walldor | 23 Dec |
 | Thermondo | [Werkstudent Customer Care Opaerations (m/w/d)](https://thermondo.jobs.personio.de/job/2949632) | Berlin (Zentrale) | 23 Dec |
+| TRUSTEQ GmbH | [Cloud &amp; Software Engineering Working Student (m/w/d)](https://trusteq-gmbh.jobs.personio.de/job/2948791) | Köln | 23 Dec |
+| TRUSTEQ GmbH | [Cybersecurity &amp; AI Intern / Working Student (m/w/d)](https://trusteq-gmbh.jobs.personio.de/job/2948796) | München | 23 Dec |
+| TRUSTEQ GmbH | [Talent Acquisition &amp; Employer Branding Intern/Working Student (w/m/d)](https://trusteq-gmbh.jobs.personio.de/job/2948814) | München | 23 Dec |
 | TYTAN Technologies GmbH | [Working Student – Data Engineering &amp; MLOps (m/f/d)](https://tytantechnologiesgmbh.recruitee.com/o/working-student-data-engineering-mlops-mfd) | Munich | 23 Dec |
 | Via | [Business Development Working Student (German-speaking)](https://job-boards.greenhouse.io/via/jobs/8998946002) | Berlin | 23 Dec |
 | 60 seconds to napoli Holding GmbH | [Werkstudent (m/w/d) als Fahrer / Chauffeur der Geschäftsführung](https://60secondstonapoli.recruitee.com/o/werkstudent-mwd-als-fahrer-chauffeur-der-geschaftsfuhrung) | Dortmund | 22 Dec |
@@ -368,11 +377,13 @@
 | Intersnack Deutschland SE | [Werkstudent Produktionsoptimierung &amp; Nachhaltigkeit](https://intersnackdeutschlandse.recruitee.com/o/werkstudent-produktionsoptimierung-nachhaltigkeit) | Grevenbroich | 22 Dec |
 | JACOBS DOUWE EGBERTS | [Werkstudent (w\|m\|d) im Bereich Quality](https://jobs.smartrecruiters.com/JACOBSDOUWEEGBERTS/744000168501939) | Bremen | 22 Dec |
 | JACOBS DOUWE EGBERTS | [Werkstudent Produktion (m/w/d)](https://jobs.smartrecruiters.com/JACOBSDOUWEEGBERTS/744000168470999) | Elmshorn | 22 Dec |
+| MPC Münchmeyer Petersen &amp; Co. GmbH | [Working Student Software Engineer AI Products (m/w/d)](https://mpcm.jobs.personio.com/job/2948607) | Hamburg | 22 Dec |
 | My Jewellery | [Werkstudent München (m/w/d)](https://myjewellery.recruitee.com/o/werkstudent-munchen-mwd-1) | München | 22 Dec |
 | Navaris Service GmbH | [Werkstudent (m/w/d) Office Management](https://q-energy.jobs.personio.de/job/2947315) | Berlin | 22 Dec |
 | Ramboll | [Copy of Werkstudent:in Verkehrsanlagenplanung (m/w/d)](https://jobs.smartrecruiters.com/Ramboll3/744000168582109) | München | 22 Dec |
 | Ramboll | [Werkstudent:in Verkehrsanlagenplanung (m/w/d)](https://jobs.smartrecruiters.com/Ramboll3/744000168582000) | Karlsruhe +1 | 22 Dec |
 | SAP IT Business Systeme | [Working Student (f/m/d) - SAP Sales &amp; Account Support for the German Federal Administration](https://jobs.smartrecruiters.com/SAPITBusinessSysteme/744000168483798) | Walldorf | 22 Dec |
+| Schmidhuber | [Werkstudent:in Learning &amp; Development (m/w/d)](https://schmidhuber.jobs.personio.de/job/2947063) | München | 22 Dec |
 | Sopra Steria | [Werkstudent AI Consulting &amp; Business Development Public Sector (m/w/d)](https://jobs.smartrecruiters.com/SopraSteria1/744000168529899) | bundesweit | 22 Dec |
 | Sopra Steria | [Werkstudent KI-Engineering im Public Sector (m/w/d)](https://jobs.smartrecruiters.com/SopraSteria1/744000168556809) | bundesweit | 22 Dec |
 | Sopra Steria | [Werkstudent Personalwesen / HR (m/w/d)](https://jobs.smartrecruiters.com/SopraSteria1/744000168529790) | München | 22 Dec |
@@ -420,6 +431,7 @@
 | Flink | [Working Student Rider Recruiting &amp; Onboarding Specialist (m/f/d)](https://jobs.smartrecruiters.com/Flink3/744000167896604) | Berlin | 18 Dec |
 | Gerresheimer | [Werkstudent im Bereich Engineering &amp; Innovation Center Molds – Fokus: Planning &amp; Controlling (m/w/d)](https://jobs.smartrecruiters.com/Gerresheimer/744000167862959) | Wackersdorf | 18 Dec |
 | Keenfinity | [Werkstudent HR-Bereich (m/w/div.)](https://jobs.smartrecruiters.com/Keenfinity/744000167905419) | Straubing | 18 Dec |
+| Light Art Space Ggmbh | [Development Working Student (m/f/d)](https://light-art-space-ggmbh.jobs.personio.de/job/2942449) | Berlin | 18 Dec |
 | MUUUH! GmbH | [Werkstudent (m/w/d) Chat und Community Management](https://muuuh-gmbh.jobs.personio.de/job/2943225) | Osnabrück +1 | 18 Dec |
 | Rausgegangen | [WERKSTUDENT:IN CONTENT CREATION RAUSGEGANGEN EVENTS (m/w/d)](https://rausgegangen.jobs.personio.de/job/2943163) | Köln +1 | 18 Dec |
 | SAP IT Business Systeme | [Werkstudent (w/m/d) – SAP BT&amp;A MEE Business Growth Office](https://jobs.smartrecruiters.com/SAPITBusinessSysteme/744000167880949) | Garching | 18 Dec |
@@ -445,6 +457,7 @@
 | Drees &amp; Sommer SE | [Werkstudent (w/m/d) Projektmanagement Infrastrukturprojekte](https://jobs.smartrecruiters.com/DreesSommerSE/744000167684969) | Leipzig +1 | 17 Dec |
 | ecotel communication ag | [Werkstudent Sales Support (m/w/d) bis zu 20 Stunden/Woche](https://ecotel.jobs.personio.de/job/2940531) | Düsseldorf | 17 Dec |
 | iLOQ | [Working Student - Partner Marketing (m/f/d)](https://iloq.teamtailor.com/jobs/8901987-working-student-partner-marketing-m-f-d) | Düsseldorf, remote | 17 Dec |
+| INTENSE AG | [Werkstudent:in Finance (m/w/d)](https://intense-ag.jobs.personio.de/job/2940285) | Würzburg | 17 Dec |
 | Isar Aerospace SE | [Working Student - Quality Engineering (m/f/d)](https://job-boards.eu.greenhouse.io/isaraerospace/jobs/5083119101) | Parsdorf | 17 Dec |
 | Isar Aerospace SE | [Working Student - Quality Management (m/f/d)](https://job-boards.eu.greenhouse.io/isaraerospace/jobs/5083018101) | Parsdorf | 17 Dec |
 | JYSK | [WERKSTUDENT/IN IM VERKAUF (M/W/D) - Düsseldorf Bilk (15 Std)](https://jobs.smartrecruiters.com/JYSK/744000167669889) | Düsseldorf | 17 Dec |
@@ -455,6 +468,7 @@
 | SAP IT Business Systeme | [Werkstudent (w/m/d) - Infrastructure Services Projects](https://jobs.smartrecruiters.com/SAPITBusinessSysteme/744000167671858) | Walldorf | 17 Dec |
 | SAP IT Business Systeme | [Working Student (f/m/d) - Infrastructure Services Projects](https://jobs.smartrecruiters.com/SAPITBusinessSysteme/744000167660488) | Walldorf | 17 Dec |
 | SAP IT Business Systeme | [Working Student (f/m/d) – ABAP Kernel Core Development &amp; AI Enablement](https://jobs.smartrecruiters.com/SAPITBusinessSysteme/744000167688372) | Walldorf | 17 Dec |
+| Schröder + Schömbs Public Relations GmbH | [Werkstudent:in Fußball-Redaktion und Zitate-Service (m/w/d)](https://schroeschoe.jobs.personio.com/job/2940699) | Berlin +1, remote | 17 Dec |
 | SIXT | [Werkstudent Accounting (m/w/d)](https://jobs.smartrecruiters.com/sixt/744000167671109) | Rostock | 17 Dec |
 | SIXT | [Werkstudent Steuern (m/w/d)](https://jobs.smartrecruiters.com/sixt/744000167679445) | Munich | 17 Dec |
 | Sopra Steria | [Werkstudent Projektunterstützung Transport &amp; Logistik (m/w/d)](https://jobs.smartrecruiters.com/SopraSteria1/744000167611171) | Frankfurt | 17 Dec |
@@ -598,6 +612,7 @@
 | JYSK | [WERKSTUDENT/IN IM VERKAUF (M/W/D) - Trier (14 Std)](https://jobs.smartrecruiters.com/JYSK/744000166225949) | Trier | 9 Dec |
 | Red Bull | [Working Student Human Resources](https://jobs.smartrecruiters.com/RedBull/744000166269319) | Munich | 9 Dec |
 | SAP IT Business Systeme | [Working Student (f/m/d) - SAP AIPD Enterprise Architecture Group](https://jobs.smartrecruiters.com/SAPITBusinessSysteme/744000166213418) | Walldorf | 9 Dec |
+| Schröder + Schömbs Public Relations GmbH | [Werkstudent:in vorbereitende Buchhaltung &amp; Office Management (m/w/d)](https://schroeschoe.jobs.personio.com/job/2927528) | Berlin +1 | 9 Dec |
 | SIXT | [Werkstudent Arbeitsschutz &amp; Sicherheitsmanagement (m/w/d)](https://jobs.smartrecruiters.com/sixt/744000166140539) | Munich | 9 Dec |
 | Ströer SE &amp; Co. KGaA (Ströer Gruppe) | [Werkstudent Bilanzbuchhaltung (m/w/d)](https://jobs.smartrecruiters.com/StrerSECoKGaAStrerGruppe/744000166208279) | Köln | 9 Dec |
 | The Nu Company Gmbh | [Werkstudent:in Produktmanagement (m/w/d) ab Februar ’27](https://the-nu-company-gmbh.jobs.personio.de/job/2928581) | Leipzig | 9 Dec |
@@ -614,6 +629,8 @@
 | FEST GmbH | [Werkstudent Technischer Einkauf &amp; Ersatzteilmanagement (m/w/d)](https://festgmbh.recruitee.com/o/werkstudent-technischer-einkauf-ersatzteilmanagement-mwd) | Goslar | 8 Dec |
 | Founders Foundation gGmbH | [Werkstudent Accelerator Operations (m/w/d)](https://founders-foundation-ggmbh.jobs.personio.com/job/2925372) | Bielefeld | 8 Dec |
 | Redcare Pharmacy | [Werkstudent - Category Management (m/w/d)](https://jobs.smartrecruiters.com/Redcare-Pharmacy/744000165985159) | Cologne | 8 Dec |
+| Reos | [Werkstudent Vermietung (m/w/d) - Hannover](https://reos.jobs.personio.com/job/2926490) | Hannover | 8 Dec |
+| Reos | [Werkstudent Vermietung (m/w/d) - Köln / Düsseldorf](https://reos.jobs.personio.com/job/2926481) | Köln +1 | 8 Dec |
 | Ströer SE &amp; Co. KGaA (Ströer Gruppe) | [Werkstudent Business Controlling (m/w/d)](https://jobs.smartrecruiters.com/StrerSECoKGaAStrerGruppe/744000165987061) | Köln | 8 Dec |
 | Thalia Bücher GmbH | [Werkstudent New Business (m/w/d)](https://jobs.smartrecruiters.com/ThaliaBcherGmbH1/744000165932419) | Münster | 8 Dec |
 | Theater Bremen GmbH- NV Bühne | [Werkstudent:in für unsere Theaterkasse und Abendkassen (m/w/d)](https://theaterbremen.jobs.personio.de/job/2925358) | Bremen | 8 Dec |
@@ -633,6 +650,7 @@
 | Speekly | [Werkstudent:in Creator Marketing (UGC / Client Services)](https://career.speekly.de/o/werkstudentin-creator-marketing-ugc-client-services) | Köln | 7 Dec |
 | Wiegel | [Werkstudent (m/w/d) kaufmännischer Bereich](https://jobs.smartrecruiters.com/Wiegel/744000165782429) | Genthin OT Dretzel | 7 Dec |
 | Lyceum | [Working Student Legal (AI Infrastructure)](https://jobs.ashbyhq.com/lyceum/f2817b43-3130-4dab-86b3-2c8179c0db11) | Berlin | 6 Dec |
+| Daa | [Werkstudent Project Success Management (m/w/d)](https://daa.jobs.personio.de/job/2921543) | Hamburg +1 | 4 Dec |
 | DYMATRIX GmbH | [Werkstudent New Business (all genders)](https://dymatrix.jobs.personio.de/job/2921564) | Berlin | 4 Dec |
 | Krombacher | [Praktikant / Werkstudent Marketing (m/w/d)](https://jobs.smartrecruiters.com/Krombacher/744000165236659) | Berlin | 4 Dec |
 | METRO/MAKRO | [Werkstudent Facility Management (m/w/d)](https://jobs.smartrecruiters.com/METROMAKRO/744000165262327) | Düsseldorf | 4 Dec |
@@ -645,6 +663,7 @@
 | Axel Springer News Media National | [Werkstudent / Sendeleitung (m/w/d)](https://jobs.smartrecruiters.com/AxelSpringerNewsMediaNational/744000165065259) | Berlin | 3 Dec |
 | Bertelsmann-Jobs | [Werkstudent Strategy (m/w/d)](https://jobs.smartrecruiters.com/Bertelsmann-Jobs/744000165005369) | Dortmund | 3 Dec |
 | Deutsches Medizinrechenzentrum GmbH | [Werkstudent (m/w/d) Sales – Healthcare SaaS](https://dmrz.jobs.personio.com/job/2919917) | Düsseldorf | 3 Dec |
+| envelio GmbH | [Working Student Motion Design &amp; AI (all genders)](https://envelio.jobs.personio.de/job/2919873) | Cologne | 3 Dec |
 | Holidaypirates | [Working Student IT Support (f/m/d)](https://holidaypirates.jobs.personio.de/job/2920043) | Germany | 3 Dec |
 | Intersnack Deutschland SE | [Werkstudent (m/w/d) Forschung &amp; Entwicklung](https://intersnackdeutschlandse.recruitee.com/o/werkstudent-mwd-forschung-entwicklung) | Alsbach-Hähnlein | 3 Dec |
 | JoinPolitics gGmbH | [Werkstudent:in HR &amp; Operations (m/w/d)](https://joinpolitics.jobs.personio.com/job/2920398) | Berlin +1, remote | 3 Dec |
@@ -663,6 +682,7 @@
 | Thalia Bücher GmbH | [Werkstudent Assortment Management (m/w/d)](https://jobs.smartrecruiters.com/ThaliaBcherGmbH1/744000165035860) | Hagen | 3 Dec |
 | /Groß und Partner GmbH | [WERKSTUDENT (M/W/D) BAULOGISTIK / Kalkulation](https://gross-und-partner.jobs.personio.de/job/2918708) | Frankfurt am Main | 2 Dec |
 | 60 seconds to napoli Holding GmbH | [Hostess / Host (m/w/d) Werkstudent / Minijob](https://60secondstonapoli.recruitee.com/o/hostess-host-mwd-werkstudent-minijob) | Freiburg | 2 Dec |
+| auxmoney GmbH | [Werkstudent im Collections (m/w/d)](https://auxmoney-gmbh.jobs.personio.de/job/2918405) | Düsseldorf | 2 Dec |
 | Bertelsmann-Jobs | [Werkstudent Trainingsmanagement (m/w/d)](https://jobs.smartrecruiters.com/Bertelsmann-Jobs/744000164789282) | Gütersloh | 2 Dec |
 | collana dynamics GmbH | [Werkstudent (m/w/d) Recruiting](https://collana.jobs.personio.de/job/2918455) | Hamburg +1, remote | 2 Dec |
 | Crc Clean Room Consulting Gmbh | [Werkstudent Business Development &amp; Market Research\*](https://crc-clean-room-consulting-gmbh.jobs.personio.com/job/2918014) | Freiburg | 2 Dec |
@@ -688,12 +708,14 @@
 | Smiths Group | [Werkstudent Forschung &amp; Entwicklung - Bereich Aviation Security (m/w/d)](https://jobs.smartrecruiters.com/SmithsGroup2/744000164507109) | Wiesbaden | 1 Dec |
 | STARK | [Working Student – Recruitment &amp; Executive Support (All genders)](https://job-boards.eu.greenhouse.io/skdse/jobs/5056220101) | Berlin | 1 Dec |
 | Ahead GmbH | [Working Student Influencer Marketing (All Genders)](https://ahead-gmbh.jobs.personio.com/job/2913189) | Hamburg Office +1, remote | 30 Nov |
+| Awsi | [Werkstudent (m/w/d) - KI-Visualisierung von Metaversekonzepten und integrierten Metadatenmodellen](https://awsi.jobs.personio.com/job/2913292) | Saarbrücken +1, remote | 30 Nov |
 | Axel Springer News Media National | [Werkstudent Commercial Strategy &amp; Brand Activation (m/w/d)](https://jobs.smartrecruiters.com/AxelSpringerNewsMediaNational/744000164235321) | Berlin | 30 Nov |
 | Drees &amp; Sommer SE | [Werkstudent (w/m/d) Terminplanung &amp; Lean Construction Management](https://jobs.smartrecruiters.com/DreesSommerSE/744000164315672) | München | 30 Nov |
 | JACOBS DOUWE EGBERTS | [Werkstudent (w\|m\|d) Controlling / Finance](https://jobs.smartrecruiters.com/JACOBSDOUWEEGBERTS/744000164276449) | Berlin | 30 Nov |
 | SAP IT Business Systeme | [Working Student (f/m/d) – IT Process Documentation, Enablement &amp; AI Innovation](https://jobs.smartrecruiters.com/SAPITBusinessSysteme/744000164253800) | Walldorf | 30 Nov |
 | Second Foundation Germany GmbH | [Working Student - System Engineering BESS (m/w/d)](https://job-boards.eu.greenhouse.io/secondfoundationgermany/jobs/5054607101) | Berlin | 30 Nov |
 | Talentrocket | [Werkstudent (m/w/d) – B2B Sales](https://talentrocket.jobs.personio.de/job/2913820) | München | 30 Nov |
+| Tertianum | [Werkstudent (m/w/d) – Recruiting / HR](https://tertianum.jobs.personio.de/job/2914576) | Berlin - Head Office | 30 Nov |
 | Thalia Bücher GmbH | [Werkstudent KI &amp; Visual Merchandising (m/w/d)](https://jobs.smartrecruiters.com/ThaliaBcherGmbH1/744000164269495) | Hagen | 30 Nov |
 | Constellr GmbH | [Working Student - Business Project Management](https://job-boards.eu.greenhouse.io/constellrgmbh/jobs/5054507101) | Munich +1 | 29 Nov |
 | montamo GmbH | [Werkstudent Lagermitarbeiter (m/w/d) - Teilzeit (20h)](https://jobs.smartrecruiters.com/MontamoGmbH/744000164179139) | Erftstadt | 29 Nov |
@@ -711,11 +733,13 @@
 | SAP IT Business Systeme | [Working Student (f/m/d) – Experience Center Munich: Operations &amp; Content Specialist](https://jobs.smartrecruiters.com/SAPITBusinessSysteme/744000163977098) | Garching | 27 Nov |
 | WTV Vogel &amp; Partner GmbH Steuerberatungsgese… | [Working Student (m/f/d) Group Communications &amp; Marketing (Start Immediately)](https://neuplaner.jobs.personio.com/job/2909714) | Berlin | 27 Nov |
 | Akademie für Kindergarten, Kita und Hort GmbH | [Werkstudent (m/w/d) Teilnehmerbetreuung für Umschulung](https://education-partners.jobs.personio.de/job/2908873) | Koblenz +1 | 26 Nov |
+| cbs Corporate Business Solutions GmbH | [Werkstudent - Master Data Management (MDM) (m/w/d)](https://cbsconsulting.recruitee.com/o/werkstudent-master-data-management-mdm-mwd) | Heidelberg | 26 Nov |
 | Clifford Chance | [Praktikant\*in / Werkstudent\*in (m/w/d) im Bereich IT-Support - Düsseldorf](https://jobs.smartrecruiters.com/CliffordChance/744000163850580) | Düsseldorf | 26 Nov |
 | E. Breuninger GmbH &amp; Co. | [Werkstudent:in Merchandise Planning // hybrid](https://jobs.smartrecruiters.com/EBreuningerGmbHCo/744000163876419) | Stuttgart | 26 Nov |
 | Kyon Energy Gmbh | [Werkstudent:in Finance (m/w/d)](https://kyon-energy-gmbh.jobs.personio.com/job/2907651) | München | 26 Nov |
 | LeitWerk Berlin GmbH | [Werkstudent (m/w/d) im Bereich Projektmanagment BAU in Hamburg](https://leitwerk-ag.jobs.personio.de/job/2907922) | Hamburg | 26 Nov |
 | One Mobility | [Working Student (m/f/d) Catena-X Project Management &amp; Implementation](https://onemobility.recruitee.com/o/werkstudentin-mwd-catena-x-projektmanagement-implementierung) | Reutlingen | 26 Nov |
+| Proliance | [Werkstudent (m/w/d) Sales Development – SaaS / Datenschutz &amp; IT-Security](https://proliance.jobs.personio.com/job/2907355) | München | 26 Nov |
 | yfood Labs GmbH | [Werkstudent Sales DACH (m/w/d)](https://yfoodlabs.jobs.personio.de/job/2908064) | München | 26 Nov |
 | Avaloq | [Working Student - Tax Services (12 months)](https://jobs.smartrecruiters.com/Avaloq1/744000163659999) | Berlin +1 | 25 Nov |
 | BRL BOEGE ROHDE LUEBBEHUESEN Partnerschaft m… | [Werkstudent (m/w/d) Assistenz im Bau- und Immobilienrecht](https://brl.jobs.personio.de/job/2905504) | Berlin - Pariser Platz | 25 Nov |
@@ -723,4 +747,6 @@
 | Döhler GmbH | [Werkstudent (m/w/d) - Sustainability](https://jobs.smartrecruiters.com/DohlerGmbH/744000163639085) | Darmstadt | 25 Nov |
 | Drees &amp; Sommer SE | [Werkstudent (w/m/d) Architektur](https://jobs.smartrecruiters.com/DreesSommerSE/744000163621399) | München | 25 Nov |
 | GoodBytz GmbH | [Working Student \| Produktion &amp; Inbetriebnahme (all genders)](https://goodbytz.jobs.personio.de/job/2905196) | Hamburg | 25 Nov |
+| PlanOrg Health Services GmbH | [Werkstudent SAP Basis (m/w/d)](https://planorg.jobs.personio.de/job/2905987) | Jena | 25 Nov |
 | Se3 | [Design Working Student / Intern](https://jobs.ashbyhq.com/se3/ec3cdffe-3f5f-42df-9241-d9a0556d6e04) | Munich | 25 Nov |
+| Urban Heroes Hamburg GmbH | [Founder's Associate (m/w/d) – Werkstudent oder Duales Studium](https://urbanheroes.jobs.personio.de/job/2906120) | Hamburg | 25 Nov |

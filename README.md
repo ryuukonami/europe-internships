@@ -1,22 +1,22 @@
 # Internships in Europe
 
-**1,933 internships and working student jobs at 578 companies**, in every field, not only tech. All were posted in the last 30 days, 509 of them in the last 7.
+**1,967 internships and working student jobs at 606 companies**, in every field, not only tech. All were posted in the last 30 days, 519 of them in the last 7.
 
-Updated 24 December 2026. Every link goes to the company's own job page, and each job was open when it was last checked.
+Updated 25 December 2026. Every link goes to the company's own job page, and each job was open when it was last checked.
 
 ## Pick a list
 
-**By topic:** [Tech](lists/tech.md) (284) · [Titles in English](lists/english-titles.md) (636)
+**By topic:** [Tech](lists/tech.md) (293) · [Titles in English](lists/english-titles.md) (654)
 
 | Country | Internships | Working student jobs |
 |---|---|---|
-| [Germany](lists/germany.md) | 322 | 391 |
+| [Germany](lists/germany.md) | 328 | 411 |
 | [France](lists/france.md) | 667 | 0 |
-| [Netherlands](lists/netherlands.md) | 151 | 22 |
+| [Netherlands](lists/netherlands.md) | 156 | 22 |
 | [Spain](lists/spain.md) | 54 | 0 |
-| [United Kingdom](lists/united-kingdom.md) | 50 | 1 |
-| [Italy](lists/italy.md) | 50 | 0 |
-| [Switzerland](lists/switzerland.md) | 47 | 1 |
+| [United Kingdom](lists/united-kingdom.md) | 52 | 1 |
+| [Italy](lists/italy.md) | 51 | 0 |
+| [Switzerland](lists/switzerland.md) | 48 | 1 |
 | [Austria](lists/austria.md) | 42 | 4 |
 | [Belgium](lists/belgium.md) | 23 | 0 |
 | [Portugal](lists/portugal.md) | 22 | 0 |
@@ -25,7 +25,7 @@ Updated 24 December 2026. Every link goes to the company's own job page, and eac
 | [Romania](lists/romania.md) | 8 | 4 |
 | [Hungary](lists/hungary.md) | 12 | 0 |
 | [Ireland](lists/ireland.md) | 10 | 0 |
-| [Sweden](lists/sweden.md) | 7 | 1 |
+| [Sweden](lists/sweden.md) | 6 | 1 |
 | [Lithuania](lists/lithuania.md) | 5 | 0 |
 | [Czechia](lists/czechia.md) | 4 | 0 |
 | [Luxembourg](lists/luxembourg.md) | 3 | 1 |

@@ -1,10 +1,10 @@
 # Tech internships in Europe
 
-[← All countries](../README.md) · Updated 24 December 2026 · 284 roles posted in the last 30 days
+[← All countries](../README.md) · Updated 25 December 2026 · 293 roles posted in the last 30 days
 
 Software, data, AI, IT and security roles, picked by their title.
 
-## Internships (227)
+## Internships (229)
 
 | Company | Role | Where | Posted |
 |---|---|---|---|
@@ -30,6 +30,8 @@ Software, data, AI, IT and security roles, picked by their title.
 | Neura Robotics Gmbh | [Data Operator Intern (Teleops) (Mensch)](https://jobs.ashbyhq.com/neura-robotics-gmbh/0e364b4c-7740-4602-9f33-9c540b12cd9d) | Frankfurt am Main +1, Germany | 23 Dec |
 | Neura Robotics Gmbh | [Data Operator Intern (Teleops)(human)](https://jobs.ashbyhq.com/neura-robotics-gmbh/e48ace63-4248-4add-a2ed-68aa3cf42232) | Frankfurt am Main +1, Germany | 23 Dec |
 | Transatel | [Stage - DevOps Intern H/F](https://transatel.teamtailor.com/jobs/8943066-stage-devops-intern-h-f) | Courbevoie, France | 23 Dec |
+| TRUSTEQ GmbH | [AI Engineer Intern (m/w/d)](https://trusteq-gmbh.jobs.personio.de/job/2948781) | München, Germany | 23 Dec |
+| TRUSTEQ GmbH | [AI Strategy Intern (m/w/d)](https://trusteq-gmbh.jobs.personio.de/job/2948788) | München, Germany | 23 Dec |
 | ALTEN | [Stage Innovation : Ingénieur Jumeau numérique / Validation / IA / NLP](https://jobs.smartrecruiters.com/ALTEN/744000168478253) | Sèvres, France | 22 Dec |
 | Delivery Hero | [Brand Ads Data Analyst Intern Spain](https://jobs.smartrecruiters.com/deliveryhero/744000168499159) | Madrid, Spain | 22 Dec |
 | HEMERIA | [STAGE : Machine learning appliqué à la maintenance prédictive des équipements satellite](https://hemeriagroup.recruitee.com/o/stage-machine-learning-applique-a-la-maintenance-predictive-des-equipements-satellite) | Toulouse, France | 22 Dec |
@@ -236,7 +238,7 @@ Software, data, AI, IT and security roles, picked by their title.
 | Talan | [Stage de fin d'études - Consultant IT - Transports &amp; Mobilités (H/F)](https://jobs.smartrecruiters.com/Talan/744000163682405) | Paris, France | 25 Nov |
 | Talan | [Stage de fin d'études - Consultant IT– Assurance &amp; Santé (H/F)](https://jobs.smartrecruiters.com/Talan/744000163682030) | Paris, France | 25 Nov |
 
-## Working student jobs (57)
+## Working student jobs (64)
 
 | Company | Role | Where | Posted |
 |---|---|---|---|
@@ -244,7 +246,10 @@ Software, data, AI, IT and security roles, picked by their title.
 | HR Dpt. | [Werkstudent (m/w/d) IT, Digitalisierung &amp; KI](https://jobs.smartrecruiters.com/HRDpt/744000168710800) | Berlin, Germany | 23 Dec |
 | SAP IT Business Systeme | [Working Student (f/m/d) - Industry AI Product Strategy](https://jobs.smartrecruiters.com/SAPITBusinessSysteme/744000168754808) | Walldorf, Germany | 23 Dec |
 | Tipico | [IT Working Student (m/f/x)](https://jobs.smartrecruiters.com/Tipico/744000168710145) | Slavonski Brod, Croatia | 23 Dec |
+| TRUSTEQ GmbH | [Cloud &amp; Software Engineering Working Student (m/w/d)](https://trusteq-gmbh.jobs.personio.de/job/2948791) | Köln, Germany | 23 Dec |
+| TRUSTEQ GmbH | [Cybersecurity &amp; AI Intern / Working Student (m/w/d)](https://trusteq-gmbh.jobs.personio.de/job/2948796) | München, Germany | 23 Dec |
 | TYTAN Technologies GmbH | [Working Student – Data Engineering &amp; MLOps (m/f/d)](https://tytantechnologiesgmbh.recruitee.com/o/working-student-data-engineering-mlops-mfd) | Munich, Germany | 23 Dec |
+| MPC Münchmeyer Petersen &amp; Co. GmbH | [Working Student Software Engineer AI Products (m/w/d)](https://mpcm.jobs.personio.com/job/2948607) | Hamburg, Germany | 22 Dec |
 | Sopra Steria | [Werkstudent AI Consulting &amp; Business Development Public Sector (m/w/d)](https://jobs.smartrecruiters.com/SopraSteria1/744000168529899) | bundesweit, Germany | 22 Dec |
 | Sopra Steria | [Werkstudent KI-Engineering im Public Sector (m/w/d)](https://jobs.smartrecruiters.com/SopraSteria1/744000168556809) | bundesweit, Germany | 22 Dec |
 | Thermondo | [Werkstudent Sales Operations – AI &amp; Automation (m/w/d)](https://thermondo.jobs.personio.de/job/2948059) | Berlin (Zentrale), Germany | 22 Dec |
@@ -285,6 +290,7 @@ Software, data, AI, IT and security roles, picked by their title.
 | Berlin Coding Company GmbH | [Werkstudent IT – IT-Support &amp; Systemadministration (m/w/d)](https://ckm-group.jobs.personio.com/job/2924802) | Wiesbaden +1, Germany | 7 Dec |
 | SAP IT Business Systeme | [Working Student (f/m/d) AI-Driven Customer Success for SAP Customer Experience](https://jobs.smartrecruiters.com/SAPITBusinessSysteme/744000165789569) | Walldorf, Germany | 7 Dec |
 | Lyceum | [Working Student Legal (AI Infrastructure)](https://jobs.ashbyhq.com/lyceum/f2817b43-3130-4dab-86b3-2c8179c0db11) | Berlin, Germany | 6 Dec |
+| envelio GmbH | [Working Student Motion Design &amp; AI (all genders)](https://envelio.jobs.personio.de/job/2919873) | Cologne, Germany | 3 Dec |
 | Holidaypirates | [Working Student IT Support (f/m/d)](https://holidaypirates.jobs.personio.de/job/2920043) | Germany, Germany | 3 Dec |
 | revel8 GmbH | [Working Student Software Engineering - Learning Experience (all genders)](https://revel8.jobs.personio.com/job/2919382) | Munich, Germany | 3 Dec |
 | SAP IT Business Systeme | [Working Student (f/m/d) - Project Management: Sovereign Cloud Alliances](https://jobs.smartrecruiters.com/SAPITBusinessSysteme/744000164992058) | St.Leon-Rot, Germany | 3 Dec |
@@ -292,8 +298,11 @@ Software, data, AI, IT and security roles, picked by their title.
 | Delta Electronics | [Working Student - Robotics &amp; Application Development (m/f/d)](https://jobs.smartrecruiters.com/DeltaElectronics/744000164800039) | Stuttgart, Germany | 2 Dec |
 | Delta Electronics | [Working Student (m/f/d) - Marketing &amp; Sales Support, Robotics](https://jobs.smartrecruiters.com/DeltaElectronics/744000164798770) | Stuttgart, Germany | 2 Dec |
 | Constellr GmbH | [Working Student - Ops IT](https://job-boards.eu.greenhouse.io/constellrgmbh/jobs/5055761101) | Munich +1, Germany | 1 Dec |
+| Awsi | [Werkstudent (m/w/d) - KI-Visualisierung von Metaversekonzepten und integrierten Metadatenmodellen](https://awsi.jobs.personio.com/job/2913292) | Saarbrücken +1, Germany, remote | 30 Nov |
 | SAP IT Business Systeme | [Working Student (f/m/d) – IT Process Documentation, Enablement &amp; AI Innovation](https://jobs.smartrecruiters.com/SAPITBusinessSysteme/744000164253800) | Walldorf, Germany | 30 Nov |
 | Thalia Bücher GmbH | [Werkstudent KI &amp; Visual Merchandising (m/w/d)](https://jobs.smartrecruiters.com/ThaliaBcherGmbH1/744000164269495) | Hagen, Germany | 30 Nov |
 | BarmeniaGothaer AG | [Werkstudent\*in im IT-Projekt - Identity &amp; Access Management](https://jobs.smartrecruiters.com/BarmeniaGothaerAG/744000164039151) | Köln, Germany | 27 Nov |
 | Betterdoc | [Working Student Data &amp; AI (m/f/d)](https://betterdoc.jobs.personio.de/job/2910140) | Köln +1, Germany | 27 Nov |
+| cbs Corporate Business Solutions GmbH | [Werkstudent - Master Data Management (MDM) (m/w/d)](https://cbsconsulting.recruitee.com/o/werkstudent-master-data-management-mdm-mwd) | Heidelberg, Germany | 26 Nov |
 | Clifford Chance | [Praktikant\*in / Werkstudent\*in (m/w/d) im Bereich IT-Support - Düsseldorf](https://jobs.smartrecruiters.com/CliffordChance/744000163850580) | Düsseldorf, Germany | 26 Nov |
+| Proliance | [Werkstudent (m/w/d) Sales Development – SaaS / Datenschutz &amp; IT-Security](https://proliance.jobs.personio.com/job/2907355) | München, Germany | 26 Nov |

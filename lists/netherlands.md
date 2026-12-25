@@ -1,8 +1,8 @@
 # Internships in the Netherlands
 
-[← All countries](../README.md) · Updated 24 December 2026 · 173 roles posted in the last 30 days
+[← All countries](../README.md) · Updated 25 December 2026 · 178 roles posted in the last 30 days
 
-## Internships (151)
+## Internships (156)
 
 | Company | Role | Where | Posted |
 |---|---|---|---|
@@ -18,6 +18,7 @@
 | The July | [Front Office Intern](https://thejuly.teamtailor.com/jobs/8940246-front-office-intern) | Amsterdam | 23 Dec |
 | Vion Food Group | [Hbo-stage Finance &amp; Control](https://werkenbijvion.nl/o/hbo-stage-finance-control) | Boxtel | 23 Dec |
 | e-Luscious | [E-commerce stage](https://eluscious.recruitee.com/o/e-commerce-stage) | Hilversum | 22 Dec |
+| Get E | [Account Manager Intern (February 2027)](https://get-e.jobs.personio.de/job/2947578) | Hoofddorp | 22 Dec |
 | KPMG Nederland | [Stagiair(e) Strategy &amp; Operations - Financial Sector](https://jobs.smartrecruiters.com/kpmgnederland/744000168485104) | Amstelveen, remote | 22 Dec |
 | O My Bag | [Wholesale &amp; Sales Stage](https://omybag.recruitee.com/o/wholesale-sales-stage-1) | Amsterdam | 22 Dec |
 | Santen | [Medical Affairs Intern – Digital, AI &amp; Med Ed](https://jobs.smartrecruiters.com/santen/744000168483319) | Amsterdam | 22 Dec |
@@ -47,10 +48,13 @@
 | KPMG Nederland | [Stagiair(e) Strategy](https://jobs.smartrecruiters.com/kpmgnederland/744000167897819) | Amstelveen | 18 Dec |
 | SKYTREE | [Policy &amp; CDR Market Intern](https://skytree.recruitee.com/o/policy-cdr-market-intern) | Amsterdam | 18 Dec |
 | Walibi Holland | [Mbo-stage Receptie Walibi Village](https://walibiholland.recruitee.com/o/mbo-stage-receptie-walibi-village) | Biddinghuizen | 18 Dec |
+| GGz Centraal | [Stage MBO verpleegkunde niveau 4](https://ggzcentraal.recruitee.com/o/stage-mbo-verpleegkunde-niveau-4) | Ermelo | 17 Dec |
 | JYSK | [Stage Retail](https://jobs.smartrecruiters.com/JYSK/744000167615319) | Alphen aan den Rijn +1 | 17 Dec |
 | Santen | [Global Product Supply Finance &amp; Data Analytics Intern](https://jobs.smartrecruiters.com/santen/744000167702334) | Amsterdam | 17 Dec |
 | Amsterdam Music Harbour | [A&amp;R Intern - Spinnin' Records](https://spinninrecordsandwmgbenelux.recruitee.com/o/ar-intern-spinnin-records) | Amsterdam | 16 Dec |
+| ASM | [ASM Global Internships](https://www.asm.com/open-vacancies/?gh_jid=5071808101) | Netherlands &gt; Almere | 16 Dec |
 | B&amp;S International | [Creative Design Internship](https://jobs.smartrecruiters.com/BSInternational/744000167459075) | Dordrecht | 16 Dec |
+| Ballast Nedam | [Stage Technische Applicatie Consultant](https://ballastnedam.recruitee.com/o/stage-technische-applicatie-consultant-1) | Utrecht | 16 Dec |
 | Centric | [Stage \| Social Media &amp; Marketing](https://centric.recruitee.com/o/stage-social-media-marketing) | Gouda | 16 Dec |
 | CKE | [Stagiair(e) Programmering Café C](https://cke.teamtailor.com/jobs/8897915-stagiair-e-programmering-cafe-c) | Eindhoven | 16 Dec |
 | GGZ Oost Brabant | [Stage Social Work / Social Studies HBO GGZ](https://werkenbij.ggzoostbrabant.nl/o/stage-social-work-social-studies-hbo-ggz) | Deurne +3 | 16 Dec |
@@ -116,6 +120,7 @@
 | Parfumado | [Social Media Intern](https://parfumado.recruitee.com/o/social-media-intern) | Amsterdam | 4 Dec |
 | Delta Electronics | [Support Specialist Internship - SAP Authorization Management](https://jobs.smartrecruiters.com/DeltaElectronics/744000165053979) | Hoofddorp | 3 Dec |
 | Döhler GmbH | [Stage - HR Recruitment](https://jobs.smartrecruiters.com/DohlerGmbH/744000164987971) | Oosterhout | 3 Dec |
+| Goliath | [Human Resources &amp; Talent Acquisition Internship](https://apply.workable.com/j/0BB7C3CB7C) | Hattem | 3 Dec |
 | KnowBe4 | [Demand Generation Intern (Fluent in French) (Located in the Netherlands)](https://job-boards.greenhouse.io/knowbe4/jobs/8970686002) | Utrecht | 3 Dec |
 | KnowBe4 | [Sales Development Representative Intern(Fluent in Polish or Romanian) (Located in the Netherlands)](https://job-boards.greenhouse.io/knowbe4/jobs/8969813002) | Utrecht | 3 Dec |
 | Koninklijke Sportfondsen Nederland B.V. | [Stagiair social media &amp; communicatie](https://koninklijkesportfondsennederlandbv.recruitee.com/o/stagiair-social-media-communicatie) | Rotterdam | 3 Dec |

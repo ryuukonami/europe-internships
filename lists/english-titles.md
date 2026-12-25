@@ -1,10 +1,10 @@
 # Internships in Europe with an English title
 
-[← All countries](../README.md) · Updated 24 December 2026 · 636 roles posted in the last 30 days
+[← All countries](../README.md) · Updated 25 December 2026 · 654 roles posted in the last 30 days
 
 The title is in English, but the job may still ask for the local language. Check before you apply.
 
-## Internships (508)
+## Internships (520)
 
 | Company | Role | Where | Posted |
 |---|---|---|---|
@@ -32,8 +32,12 @@ The title is in English, but the job may still ask for the local language. Check
 | Neura Robotics Gmbh | [Data Operator Intern (Teleops)(human)](https://jobs.ashbyhq.com/neura-robotics-gmbh/e48ace63-4248-4add-a2ed-68aa3cf42232) | Frankfurt am Main +1, Germany | 23 Dec |
 | Polestar | [Order to Delivery Intern \| Norway](https://polestar.teamtailor.com/jobs/8939630-order-to-delivery-intern-norway) | Oslo, Norway | 23 Dec |
 | SolarWinds | [User Experience Intern](https://jobs.solarwinds.com/job-detail/?gh_jid=4765790005&gh_jid=4765790005) | Brno, Czechia | 23 Dec |
+| Tandem | [Creative Production Intern, Social Media](https://tandem.jobs.personio.com/job/2949372) | Berlin, Germany | 23 Dec |
 | The July | [Front Office Intern](https://thejuly.teamtailor.com/jobs/8940246-front-office-intern) | Amsterdam, Netherlands | 23 Dec |
+| TRUSTEQ GmbH | [AI Engineer Intern (m/w/d)](https://trusteq-gmbh.jobs.personio.de/job/2948781) | München, Germany | 23 Dec |
+| TRUSTEQ GmbH | [AI Strategy Intern (m/w/d)](https://trusteq-gmbh.jobs.personio.de/job/2948788) | München, Germany | 23 Dec |
 | Yepoda | [Trade Marketing Intern (m/f/d)](https://jobs.ashbyhq.com/yepoda/afddd5bb-f220-4e37-914a-b79f0d172ad5) | Berlin, Germany | 23 Dec |
+| Aeyde | [Merchandising Intern (f/m/d) - March 2027](https://aeyde.jobs.personio.de/job/2947206) | Berlin, Germany | 22 Dec |
 | Arvana GmbH | [Growth Intern (m/w/d)](https://arvana.jobs.personio.com/job/2946859) | Berlin +1, Germany | 22 Dec |
 | Backmarket | [Seller Operations &amp; Business Development Intern](https://jobs.ashbyhq.com/backmarket/a2d647bf-ab8d-48c5-8fa5-25d11fe55f54) | Paris, France | 22 Dec |
 | Bosch Group | [Extracurricular Internship: Industrialization Project Management (f/m/div.)](https://jobs.smartrecruiters.com/BoschGroup/744000168509770) | Aveiro, Portugal | 22 Dec |
@@ -48,6 +52,7 @@ The title is in English, but the job may still ask for the local language. Check
 | Delivery Hero | [Intern Sales Executive Romania](https://jobs.smartrecruiters.com/deliveryhero/744000168495397) | Bucharest, Romania | 22 Dec |
 | European Network | [Advocacy Intern](https://ippf.jobs.personio.com/job/2947229) | Brussels +1, Belgium | 22 Dec |
 | Flagright | [Product Operations Intern](https://jobs.ashbyhq.com/flagright.com/b372f2b5-71d1-462f-a63e-f54ab9992d37) | London, United Kingdom | 22 Dec |
+| Get E | [Account Manager Intern (February 2027)](https://get-e.jobs.personio.de/job/2947578) | Hoofddorp, Netherlands | 22 Dec |
 | Hesperia World | [Event Coordinator Intern - Secrets Lanzarote Resort &amp; Spa](https://hesperiaworld.teamtailor.com/jobs/8937214-event-coordinator-intern-secrets-lanzarote-resort-spa) | Puerto Calero +5, Spain | 22 Dec |
 | Kanadevia Inova | [Intern (Tendering &amp; Construction Renewable Gas)](https://jobs.smartrecruiters.com/KanadeviaInova/744000168480760) | Levice, Slovakia | 22 Dec |
 | LegalAndGeneral | [Intern - Finance - Cardiff - 2027](https://jobs.smartrecruiters.com/LegalAndGeneral/744000168524860) | Cardiff, United Kingdom | 22 Dec |
@@ -78,6 +83,7 @@ The title is in English, but the job may still ask for the local language. Check
 | Bynder | [Social Media &amp; Employee Advocacy Intern](https://jobs.ashbyhq.com/bynder/01e234f3-62f1-41c1-ae76-71197b8511a0) | Amsterdam, Netherlands | 21 Dec |
 | Clera | [Founders Associate Intern](https://jobs.ashbyhq.com/Clera/c8d13f78-c168-4ced-b1ee-bf7968a48d74) | Berlin, Germany | 21 Dec |
 | Delivery Hero | [Intern, Product Operations (Vendor)](https://jobs.smartrecruiters.com/deliveryhero/744000168219159) | Berlin, Germany | 21 Dec |
+| Eatable Adventures Italy SRL | [Innovation &amp; Entrepreneurship Intern (Verona)](https://eatable-adventures.jobs.personio.com/job/2945919) | Verona, Italy | 21 Dec |
 | Financial Times | [FT Operations Intern (6 month, starting January 2027)](https://job-boards.eu.greenhouse.io/financialtimes33/jobs/5083242101) | United Kingdom, United Kingdom | 21 Dec |
 | Homa | [Strategic Project Manager Intern](https://apply.workable.com/j/2EA17AF0CC) | Paris, France | 21 Dec |
 | Huawei Research Center Germany | [Intern - Optics Research](https://huaweiresearchcentergermanyaustria.teamtailor.com/jobs/8925881-intern-optics-research) | Jena, Germany | 21 Dec |
@@ -102,6 +108,7 @@ The title is in English, but the job may still ask for the local language. Check
 | Statkraft | [Summer Internship 2027 – Technology &amp; Process / Develop &amp; Construct](https://jobs.smartrecruiters.com/Statkraft1/744000168174470) | Oslo, Norway | 21 Dec |
 | Statkraft | [Summer Internship 2027 – TTC Civil and Dam Safety](https://jobs.smartrecruiters.com/Statkraft1/744000168174149) | Oslo, Norway | 21 Dec |
 | Sungrow Deutschland GmbH | [IT Application &amp; Data Support Intern - Germany](https://sungrow-emea.jobs.personio.de/job/2946225) | Germany - Munich, Germany | 21 Dec |
+| Thermulon | [Chemical Engineering Intern - Year 2/3 Student (12-Month Placement)](https://apply.workable.com/j/8DBF02699B) | London, United Kingdom | 21 Dec |
 | Vidia GmbH | [AI Intern (m/w/d)](https://vidia.jobs.personio.de/job/2945394) | München, Germany | 21 Dec |
 | Accor | [Banqueting Intern](https://jobs.smartrecruiters.com/Accor/744000167837134) | Amsterdam, Netherlands | 18 Dec |
 | Accor | [Cost Control Intern](https://jobs.smartrecruiters.com/Accor/744000167838125) | Amsterdam, Netherlands | 18 Dec |
@@ -132,6 +139,7 @@ The title is in English, but the job may still ask for the local language. Check
 | SKYTREE | [Policy &amp; CDR Market Intern](https://skytree.recruitee.com/o/policy-cdr-market-intern) | Amsterdam, Netherlands | 18 Dec |
 | STOW Group | [Cross Media Design Internship (m/f/x)](https://jobs.smartrecruiters.com/stowgroup/744000167820140) | Lokeren, Belgium | 18 Dec |
 | Superhuman Platform Inc | [Software Engineer, Intern, Summer 2027](https://jobs.ashbyhq.com/Superhuman%20Platform%20Inc/e981057f-bde5-46fb-b86e-8654e8379e56) | Hub - Berlin, Germany | 18 Dec |
+| Thermulon | [Chemistry Intern - Year 2/3 Student (12-Month Placement)](https://apply.workable.com/j/62004A5108) | London, United Kingdom | 18 Dec |
 | Artelia | [Internship - Environmental Strategy &amp; International Coordination](https://jobs.smartrecruiters.com/Artelia/744000167712389) | Saint-Herblain, France | 17 Dec |
 | Bertelsmann-Jobs | [Cyber Security Engineer Intern](https://jobs.smartrecruiters.com/Bertelsmann-Jobs/744000167704221) | Riga, Latvia | 17 Dec |
 | Bertelsmann-Jobs | [SOC Analyst Intern](https://jobs.smartrecruiters.com/Bertelsmann-Jobs/744000167743534) | Riga, Latvia | 17 Dec |
@@ -159,6 +167,7 @@ The title is in English, but the job may still ask for the local language. Check
 | Amsterdam Music Harbour | [A&amp;R Intern - Spinnin' Records](https://spinninrecordsandwmgbenelux.recruitee.com/o/ar-intern-spinnin-records) | Amsterdam, Netherlands | 16 Dec |
 | Arista Networks | [HR Internship](https://jobs.smartrecruiters.com/AristaNetworks/744000167518734) | Remote, United Kingdom, remote | 16 Dec |
 | Arista Networks | [HR Internship](https://jobs.smartrecruiters.com/AristaNetworks/744000167518499) | Remote, Poland, remote | 16 Dec |
+| ASM | [ASM Global Internships](https://www.asm.com/open-vacancies/?gh_jid=5071808101) | Netherlands &gt; Almere, Netherlands | 16 Dec |
 | B&amp;S International | [Creative Design Internship](https://jobs.smartrecruiters.com/BSInternational/744000167459075) | Dordrecht, Netherlands | 16 Dec |
 | Bosch Group | [Extracurricular Internship: Sales Operations Support (f/m/div.)](https://jobs.smartrecruiters.com/BoschGroup/744000167415849) | Lisboa, Portugal | 16 Dec |
 | Campus Private Job Board | [2027 American University of Kyiv Internship](https://job-boards.greenhouse.io/private_board/jobs/6296376004) | Dublin, Ireland | 16 Dec |
@@ -247,6 +256,7 @@ The title is in English, but the job may still ask for the local language. Check
 | Delta Electronics | [ESG Intern](https://jobs.smartrecruiters.com/DeltaElectronics/744000166983979) | Hoofddorp, Netherlands | 14 Dec |
 | Human Rights Watch | [Development &amp; Outreach Department Intern](https://job-boards.greenhouse.io/humanrightswatch/jobs/8985324002) | London, United Kingdom | 14 Dec |
 | KBRA | [2027 Intern - Corporate Assessment (Dublin)](https://job-boards.greenhouse.io/krollbondratingagency/jobs/8985179002) | Dublin, Ireland | 14 Dec |
+| Kolmar Group AG | [Internship Administration (up to 6 months)](https://kolmargroup.jobs.personio.com/job/2933730) | Zug, Switzerland | 14 Dec |
 | Max Mara Fashion Group | [Visual Merchandising - Internship](https://jobs.smartrecruiters.com/MaxMaraFashionGroup/744000166915216) | Reggio Emilia, Italy | 14 Dec |
 | Mute Labs Gmbh | [People &amp; Culture and Office Management Intern (m/f/d) – Mandatory Internship (Pflichtpraktikum), 3–6 months o…](https://mute-labs-gmbh.jobs.personio.de/job/2935335) | Berlin, Germany | 14 Dec |
 | Parfumado | [Operations &amp; Supply Chain Intern](https://parfumado.recruitee.com/o/operations-supply-chain-intern) | Amsterdam, Netherlands | 14 Dec |
@@ -274,6 +284,7 @@ The title is in English, but the job may still ask for the local language. Check
 | KBRA | [2027 Intern - Finance (Dublin)](https://job-boards.greenhouse.io/krollbondratingagency/jobs/8965530002) | Dublin, Ireland | 11 Dec |
 | KBRA | [2027 Intern - Financial Institutions (Dublin)](https://job-boards.greenhouse.io/krollbondratingagency/jobs/8972138002) | Dublin, Ireland | 11 Dec |
 | Lio | [User Adoption &amp; Product Communication Intern (all genders)](https://jobs.ashbyhq.com/lio/9b0af6df-d576-4370-ba51-72fe802210df) | Munich Office, Germany | 11 Dec |
+| Merantix Fund Management GmbH | [Founders Associate Intern](https://merantix.jobs.personio.de/job/2931816) | Berlin, Germany | 11 Dec |
 | Neura Robotics Gmbh | [Supply Chain Operations Intern (human)](https://jobs.ashbyhq.com/neura-robotics-gmbh/78c7685c-6006-44d9-8dad-7873962dda56) | Metzingen / Riederich, Germany | 11 Dec |
 | Neura Robotics Gmbh | [Supply Chain Operations Intern (Mensch)](https://jobs.ashbyhq.com/neura-robotics-gmbh/3080889a-e456-45ae-82ad-6aac0525ce12) | Metzingen / Riederich, Germany | 11 Dec |
 | Red Bull | [Internship Global Music Marketing](https://jobs.smartrecruiters.com/RedBull/744000166633942) | Fuschl, Austria | 11 Dec |
@@ -310,7 +321,6 @@ The title is in English, but the job may still ask for the local language. Check
 | Anton Paar | [Summer Internship (f/m/x) – Your Opportunity for Summer 2027](https://jobs.smartrecruiters.com/AntonPaar1/744000166125465) | Graz, Austria | 9 Dec |
 | Aptura | [Expert Network Intern](https://jobs.ashbyhq.com/aptura/8aca1e2d-34e7-47a1-82d3-3629234f1c58) | London, United Kingdom | 9 Dec |
 | Ayming | [HR Intern](https://jobs.smartrecruiters.com/Ayming/744000166210961) | London, United Kingdom | 9 Dec |
-| Bosch Group | [Internship in Project Purchasing Engineer](https://jobs.smartrecruiters.com/BoschGroup/744000166245605) | Tranås, Sweden | 9 Dec |
 | Butternut Box | [Influencer Marketing Intern](https://job-boards.greenhouse.io/butternutbox/jobs/8978351002) | Amsterdam, Netherlands | 9 Dec |
 | C1 Green Chemicals Ag | [Master's Thesis / Internship – Automated Process Synthesis (f/m/d)](https://c1-green-chemicals-ag.jobs.personio.com/job/2927610) | Berlin, Germany | 9 Dec |
 | Continental | [Internship HR Systems (8h)](https://jobs.smartrecruiters.com/Continental/744000166292699) | Timișoara, Romania | 9 Dec |
@@ -326,6 +336,7 @@ The title is in English, but the job may still ask for the local language. Check
 | MET Group | [Legal Intern](https://jobs.smartrecruiters.com/METGroup/744000166208379) | Madrid, Spain | 9 Dec |
 | Nexthink | [Reception &amp; Workplace Experience Intern (Current students or FreshGrads only)](https://jobs.smartrecruiters.com/Nexthink/744000166222695) | Lausanne, Switzerland | 9 Dec |
 | Planet A Foods GmbH | [Food Scientist Intern (f/m/d)](https://planetafoods.jobs.personio.de/job/2927463) | Munich, Germany | 9 Dec |
+| Proxity GmbH | [Intern (m/f/d) Transactions - Real Estate Logistics](https://proxity-gmbh.jobs.personio.com/job/2927367) | Frankfurt am Main, Germany | 9 Dec |
 | Rocket Factory Augsburg AG | [Intern (f/m/d) Flight Termination System Test and Hardware](https://job-boards.eu.greenhouse.io/rocketfactoryaugsburgag/jobs/5073574101) | Augsburg, Germany | 9 Dec |
 | Rocket Factory Augsburg AG | [Intern Range Tracking and Autonomous Flight Safety (m/f/d)](https://job-boards.eu.greenhouse.io/rocketfactoryaugsburgag/jobs/5073650101) | Augsburg, Germany | 9 Dec |
 | SAP IT Business Systeme | [SAP iXp Intern - Technical Support Operations Intern](https://jobs.smartrecruiters.com/SAPITBusinessSysteme/744000166225259) | Budapest, Hungary | 9 Dec |
@@ -397,6 +408,7 @@ The title is in English, but the job may still ask for the local language. Check
 | Eurofins | [Internship in Group Internal Audit](https://jobs.smartrecruiters.com/Eurofins/744000165073157) | Katowice, Poland | 3 Dec |
 | Fever | [M&amp;A Integration Intern](https://job-boards.eu.greenhouse.io/feverup/jobs/4761548101) | Madrid, Spain | 3 Dec |
 | Glencore UK | [Glencore – 2027 Industrial Placement Programme – Commercial Engineering](https://job-boards.eu.greenhouse.io/glencoreuk/jobs/5058411101) | London, United Kingdom | 3 Dec |
+| Goliath | [Human Resources &amp; Talent Acquisition Internship](https://apply.workable.com/j/0BB7C3CB7C) | Hattem, Netherlands | 3 Dec |
 | Human Rights Watch | [Crisis, Conflict and Arms Division Intern](https://job-boards.greenhouse.io/humanrightswatch/jobs/8970415002) | London, United Kingdom | 3 Dec |
 | Institut Mines-Télécom | [Master's Thesis Internship (5 months) Does AI-generated music make us move as much?](https://institutminestelecom.recruitee.com/o/stage-master-2-la-musique-generee-par-ia-nous-fait-elle-vraiment-bouger) | Alès, France | 3 Dec |
 | KnowBe4 | [Demand Generation Intern (Fluent in French) (Located in the Netherlands)](https://job-boards.greenhouse.io/knowbe4/jobs/8970686002) | Utrecht, Netherlands | 3 Dec |
@@ -517,7 +529,7 @@ The title is in English, but the job may still ask for the local language. Check
 | The Nunatak Group GmbH | [Internship Human Resources](https://nunatak.jobs.personio.de/job/2905920) | München, Germany | 25 Nov |
 | Unit4 | [Finance FP&amp;A Internship](https://jobs.smartrecruiters.com/Unit44/744000163669399) | Lisbon, Portugal | 25 Nov |
 
-## Working student jobs (128)
+## Working student jobs (134)
 
 | Company | Role | Where | Posted |
 |---|---|---|---|
@@ -529,6 +541,9 @@ The title is in English, but the job may still ask for the local language. Check
 | SAP IT Business Systeme | [Working Student (f/m/d) - Industry AI Product Strategy](https://jobs.smartrecruiters.com/SAPITBusinessSysteme/744000168754808) | Walldorf, Germany | 23 Dec |
 | SAP IT Business Systeme | [Working Student (f/m/d) – Customer Experience &amp; Demand Generation](https://jobs.smartrecruiters.com/SAPITBusinessSysteme/744000168713598) | Walldor, Germany | 23 Dec |
 | Tipico | [IT Working Student (m/f/x)](https://jobs.smartrecruiters.com/Tipico/744000168710145) | Slavonski Brod, Croatia | 23 Dec |
+| TRUSTEQ GmbH | [Cloud &amp; Software Engineering Working Student (m/w/d)](https://trusteq-gmbh.jobs.personio.de/job/2948791) | Köln, Germany | 23 Dec |
+| TRUSTEQ GmbH | [Cybersecurity &amp; AI Intern / Working Student (m/w/d)](https://trusteq-gmbh.jobs.personio.de/job/2948796) | München, Germany | 23 Dec |
+| TRUSTEQ GmbH | [Talent Acquisition &amp; Employer Branding Intern/Working Student (w/m/d)](https://trusteq-gmbh.jobs.personio.de/job/2948814) | München, Germany | 23 Dec |
 | TYTAN Technologies GmbH | [Working Student – Data Engineering &amp; MLOps (m/f/d)](https://tytantechnologiesgmbh.recruitee.com/o/working-student-data-engineering-mlops-mfd) | Munich, Germany | 23 Dec |
 | Via | [Business Development Working Student (German-speaking)](https://job-boards.greenhouse.io/via/jobs/8998946002) | Berlin, Germany | 23 Dec |
 | Vitestro | [Working Student Finance (Part-Time)](https://vitestro.recruitee.com/o/working-student-finance-part-time) | Utrecht, Netherlands | 23 Dec |
@@ -536,6 +551,7 @@ The title is in English, but the job may still ask for the local language. Check
 | Bunch | [Operations &amp; Strategy Working Student - Compliance](https://jobs.ashbyhq.com/bunch/50b938d8-a39e-4e5f-a96e-2dd18473a5d9) | Berlin +1, Germany | 22 Dec |
 | Celonis | [Working Student - Query Engine / Database Systems](https://job-boards.greenhouse.io/celonis/jobs/8068499003?gh_jid=8068499003) | Munich, Germany | 22 Dec |
 | EBX Technologies GmbH | [Operations Working Student (d/f/m)](https://ebx-technologies.jobs.personio.com/job/2948020) | München, Germany | 22 Dec |
+| MPC Münchmeyer Petersen &amp; Co. GmbH | [Working Student Software Engineer AI Products (m/w/d)](https://mpcm.jobs.personio.com/job/2948607) | Hamburg, Germany | 22 Dec |
 | SAP IT Business Systeme | [Working Student (f/m/d) - SAP Sales &amp; Account Support for the German Federal Administration](https://jobs.smartrecruiters.com/SAPITBusinessSysteme/744000168483798) | Walldorf, Germany | 22 Dec |
 | ABOUT YOU SE &amp; Co. KG | [Working Student - Account Management (all genders)](https://jobs.smartrecruiters.com/ABOUTYOUGmbH/744000168244539) | Hamburg, Germany | 21 Dec |
 | ABOUT YOU SE &amp; Co. KG | [Working Student – Anti-Financial Crime (AFC) &amp; Screening (all genders)](https://jobs.smartrecruiters.com/ABOUTYOUGmbH/744000168242255) | Hamburg, Germany | 21 Dec |
@@ -549,6 +565,7 @@ The title is in English, but the job may still ask for the local language. Check
 | Bertelsmann-Jobs | [Working Student Finance, Controlling &amp; Accounting (m/f/d)](https://jobs.smartrecruiters.com/Bertelsmann-Jobs/744000167817879) | Baden-Baden +1, Germany | 18 Dec |
 | Eurofins | [Working Student (m/f/d) Data Management &amp; International Project Support](https://jobs.smartrecruiters.com/Eurofins/744000167918906) | Hamburg, Germany, remote | 18 Dec |
 | Flink | [Working Student Rider Recruiting &amp; Onboarding Specialist (m/f/d)](https://jobs.smartrecruiters.com/Flink3/744000167896604) | Berlin, Germany | 18 Dec |
+| Light Art Space Ggmbh | [Development Working Student (m/f/d)](https://light-art-space-ggmbh.jobs.personio.de/job/2942449) | Berlin, Germany | 18 Dec |
 | Red Bull | [Working Student Knowledge Management](https://jobs.smartrecruiters.com/RedBull/744000167881339) | Elsbethen, Austria | 18 Dec |
 | SAP IT Business Systeme | [Working Student (f/m/d) - User Experience (UX) Design at SAP Customer Experience (PD&amp;XM)](https://jobs.smartrecruiters.com/SAPITBusinessSysteme/744000167883560) | Walldorf, Germany | 18 Dec |
 | SAP IT Business Systeme | [Working Student (f/m/d) – AI Insights (PX Engineering)](https://jobs.smartrecruiters.com/SAPITBusinessSysteme/744000167840439) | Walldorf, Germany | 18 Dec |
@@ -618,6 +635,7 @@ The title is in English, but the job may still ask for the local language. Check
 | Lyceum | [Working Student Legal (AI Infrastructure)](https://jobs.ashbyhq.com/lyceum/f2817b43-3130-4dab-86b3-2c8179c0db11) | Berlin, Germany | 6 Dec |
 | DEPT® | [Community Manager - Working student](https://job-boards.greenhouse.io/dept/jobs/8445853) | Amsterdam, Netherlands | 4 Dec |
 | SAP IT Business Systeme | [Working Student (f/m/d) – P&amp;C People Relations Germany](https://jobs.smartrecruiters.com/SAPITBusinessSysteme/744000165172668) | Walldorf, Germany | 4 Dec |
+| envelio GmbH | [Working Student Motion Design &amp; AI (all genders)](https://envelio.jobs.personio.de/job/2919873) | Cologne, Germany | 3 Dec |
 | Holidaypirates | [Working Student IT Support (f/m/d)](https://holidaypirates.jobs.personio.de/job/2920043) | Germany, Germany | 3 Dec |
 | Personio SE &amp; Co. KG | [Working Student Partnerships (d/f/m)](https://personio.jobs.personio.de/job/2919785) | Munich, Germany | 3 Dec |
 | Redcare Pharmacy | [Working Student Marketplace (m/f/d)](https://jobs.smartrecruiters.com/Redcare-Pharmacy/744000165059559) | Cologne, Germany | 3 Dec |
