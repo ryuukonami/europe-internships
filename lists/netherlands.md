@@ -1,8 +1,8 @@
 # Internships in the Netherlands
 
-[← All countries](../README.md) · Updated 25 December 2026 · 178 roles posted in the last 30 days
+[← All countries](../README.md) · Updated 26 December 2026 · 173 roles posted in the last 30 days
 
-## Internships (156)
+## Internships (151)
 
 | Company | Role | Where | Posted |
 |---|---|---|---|
@@ -157,11 +157,6 @@
 | Deerns Groep BV | [Marketing &amp; Communications Internship](https://jobs.deerns.com/o/marketing-communicatie-meewerkstagiair-nl) | Den Haag | 26 Nov |
 | LeydenJar Technologies | [B2B Marketing Internship](https://leydenjar.recruitee.com/o/b2b-marketing-internship) | Leiden/Eindhoven | 26 Nov |
 | Nexio Projects | [Sales Internship: Sustainability Services 2027](https://nexioprojects1.recruitee.com/o/sales-internship-sustainability-services-2027) | Rotterdam | 26 Nov |
-| Amsterdam Music Harbour | [Internship Marketing &amp; Operations - ADA](https://spinninrecordsandwmgbenelux.recruitee.com/o/internship-marketing-operations-ada) | Amsterdam | 25 Nov |
-| Amsterdam Music Harbour | [Internship Sync &amp; Licences - Warner Chappell](https://spinninrecordsandwmgbenelux.recruitee.com/o/internship-sync-licences-warner-chappell-1) | Amsterdam | 25 Nov |
-| Amsterdam Music Harbour | [Legal stage](https://spinninrecordsandwmgbenelux.recruitee.com/o/legal-stage) | Amsterdam | 25 Nov |
-| GMB | [Stage Civiele Techniek / Werktuigbouwkunde](https://gmb.recruitee.com/o/stage-civiele-techniek-werktuigbouwkunde) | Dodewaard | 25 Nov |
-| ID-ware International B.V. | [Internship Open Application](https://id-ware.jobs.personio.com/job/2904925) | Hybrid NL +1 | 25 Nov |
 
 ## Working student jobs (22)
 
@@ -169,6 +164,7 @@
 |---|---|---|---|
 | BarentsKrans | [Werkstudent Vastgoed](https://barentskrans.recruitee.com/o/werkstudent-vastgoed-2026) | Den Haag | 23 Dec |
 | Vitestro | [Working Student Finance (Part-Time)](https://vitestro.recruitee.com/o/working-student-finance-part-time) | Utrecht | 23 Dec |
+| Blinqx | [Werkstudent Legal AI: breng AI naar de advocatuur](https://blinqx.teamtailor.com/jobs/8933804-werkstudent-legal-ai-breng-ai-naar-de-advocatuur) | Amsterdam | 22 Dec |
 | Centric | [Werkstudent \| HR Business Intelligence &amp; Analytics](https://centric.recruitee.com/o/werkstudent-hr-business-intelligence-analytics) | Gouda | 22 Dec |
 | Eye Security | [Customer Support Working Student - German Speaker](https://jobs.ashbyhq.com/eye-security/558bfbb1-0170-4433-a8ad-b06bc62cc2ed) | Netherlands | 21 Dec |
 | LessonUp | [Werkstudent Office &amp; Event Management (8-12 uur pw)](https://jobs.lessonup.com/o/werkstudent-office-event-management-8-12-uur-pw) | Den Haag | 21 Dec |
@@ -188,4 +184,3 @@
 | DEPT® | [Community Manager - Working student](https://job-boards.greenhouse.io/dept/jobs/8445853) | Amsterdam | 4 Dec |
 | De Brauw Blackstone Westbroek | [Werkstudent - Competition &amp; Regulation](https://jobs.smartrecruiters.com/DeBrauwBlackstoneWestbroek1/744000164817150) | Amsterdam | 2 Dec |
 | De Brauw Blackstone Westbroek | [Werkstudent - Data, Privacy &amp; Platform Enforcement](https://jobs.smartrecruiters.com/DeBrauwBlackstoneWestbroek1/744000164819279) | Amsterdam | 2 Dec |
-| vb&amp;t Groep | [Werkstudent Klantenservice Vastgoed](https://vbtgroep.recruitee.com/o/werkstudent-klantenservice-vastgoed-1) | Eindhoven | 25 Nov |

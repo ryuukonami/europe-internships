@@ -1,14 +1,14 @@
 # Internships in the United Kingdom
 
-[← All countries](../README.md) · Updated 25 December 2026 · 53 roles posted in the last 30 days
+[← All countries](../README.md) · Updated 26 December 2026 · 50 roles posted in the last 30 days
 
-## Internships (52)
+## Internships (50)
 
 | Company | Role | Where | Posted |
 |---|---|---|---|
 | NBCUniversal | [Creative Intern](https://jobs.smartrecruiters.com/NBCUniversal3/744000168887149) | London | 24 Dec |
-| Hcompany | [Research Intern (PhD)](https://jobs.ashbyhq.com/hcompany/117be4d8-f8d9-4483-915d-55482f2280f1) | Hybrid London | 23 Dec |
-| Hcompany | [Research Intern (PhD), Reinforcement Learning Team](https://jobs.ashbyhq.com/hcompany/68f79328-6531-4b87-aafa-bb0b860b344f) | Hybrid London | 23 Dec |
+| Hcompany | [Research Intern (PhD), Reinforcement Learning](https://jobs.ashbyhq.com/hcompany/68f79328-6531-4b87-aafa-bb0b860b344f) | Hybrid London | 23 Dec |
+| Hcompany | [Research Intern (PhD), Safety and Alignment](https://jobs.ashbyhq.com/hcompany/117be4d8-f8d9-4483-915d-55482f2280f1) | Hybrid London | 23 Dec |
 | Mistral Ai | [Applied Scientist (Internship), EMEA](https://jobs.ashbyhq.com/mistral.ai/c8beaf12-675c-4b63-a07c-8bad9260c08c) | Paris +1 | 23 Dec |
 | Flagright | [Product Operations Intern](https://jobs.ashbyhq.com/flagright.com/b372f2b5-71d1-462f-a63e-f54ab9992d37) | London | 22 Dec |
 | LegalAndGeneral | [Intern - Finance - Cardiff - 2027](https://jobs.smartrecruiters.com/LegalAndGeneral/744000168524860) | Cardiff | 22 Dec |
@@ -29,7 +29,6 @@
 | Human Rights Watch | [Development &amp; Outreach Department Intern](https://job-boards.greenhouse.io/humanrightswatch/jobs/8985324002) | London | 14 Dec |
 | Point72 | [Macro Data Analyst Internship](https://boards.greenhouse.io/point72/jobs/8985097002?gh_jid=8985097002) | London | 14 Dec |
 | KBRA | [2027 Intern - CMBS (London)](https://job-boards.greenhouse.io/krollbondratingagency/jobs/8971637002) | London | 11 Dec |
-| Bosch Group | [Undergraduate Placement Year 2027 Fleet &amp; Field Administrator (Internship)](https://jobs.smartrecruiters.com/BoschGroup/744000166426639) | Worcester | 10 Dec |
 | Control Risks | [Control Risks Summer 2027 Consulting Internship Programme - Applications Open](https://apply.workable.com/j/F459106615) | London | 10 Dec |
 | Aptura | [Expert Network Intern](https://jobs.ashbyhq.com/aptura/8aca1e2d-34e7-47a1-82d3-3629234f1c58) | London | 9 Dec |
 | Ayming | [HR Intern](https://jobs.smartrecruiters.com/Ayming/744000166210961) | London | 9 Dec |
@@ -57,10 +56,3 @@
 | Fideres | [Internship: Expression of Interest](https://job-boards.eu.greenhouse.io/fideres/jobs/5049601101) | London +3 | 26 Nov |
 | Ivcevidensia | [Veterinary Internship - Neurology](https://jobs.eu.lever.co/ivcevidensia/5848ee54-98cb-450b-8e15-5bb0f57507e5) | Ringwood | 26 Nov |
 | TEAM LEWIS | [PR Internship](https://teamlewis.teamtailor.com/jobs/8801826-pr-internship) | London | 26 Nov |
-| Aptura | [LBS Winter Intern](https://jobs.ashbyhq.com/aptura/0c0de1af-340e-4442-a5c4-a82792771480) | London | 25 Nov |
-
-## Working student jobs (1)
-
-| Company | Role | Where | Posted |
-|---|---|---|---|
-| Ariesglobal | [GroupCo - GTM working student](https://jobs.ashbyhq.com/ariesglobal/2294dc37-db52-4205-b9e5-a43d72e83b67) | London | 25 Nov |

@@ -1,13 +1,17 @@
 # Internships in Europe with an English title
 
-[← All countries](../README.md) · Updated 25 December 2026 · 654 roles posted in the last 30 days
+[← All countries](../README.md) · Updated 26 December 2026 · 639 roles posted in the last 30 days
 
 The title is in English, but the job may still ask for the local language. Check before you apply.
 
-## Internships (520)
+## Internships (509)
 
 | Company | Role | Where | Posted |
 |---|---|---|---|
+| AccorCorpo | [Corporate Communications Intern F/M/X](https://jobs.smartrecruiters.com/AccorCorpo/744000168973599) | Issy-les-Moulineaux, France | 25 Dec |
+| Clera | [AI Engineering Intern](https://jobs.ashbyhq.com/Clera/dffbd50d-bd50-4a83-aa13-d36567d89c48) | Munich, Germany | 25 Dec |
+| Delivery Hero | [Category Management Intern](https://jobs.smartrecruiters.com/deliveryhero/744000168974089) | Madrid, Spain | 25 Dec |
+| Helical | [Operations Analyst - Internship](https://apply.workable.com/j/8D97280173) | Luxembourg, Luxembourg | 25 Dec |
 | Loop Earplugs | [Customer Operations Intern](https://jobs.ashbyhq.com/loop-earplugs/671ffb28-9ffe-4f25-ac66-e3c0f6898290) | Antwerp, Belgium | 24 Dec |
 | NBCUniversal | [Creative Intern](https://jobs.smartrecruiters.com/NBCUniversal3/744000168887149) | London, United Kingdom | 24 Dec |
 | OpenUp | [Marketing Intern](https://boards.eu.greenhouse.io/openup/jobs/5088533101?gh_jid=5088533101) | Amsterdam, Netherlands | 24 Dec |
@@ -22,8 +26,8 @@ The title is in English, but the job may still ask for the local language. Check
 | Eurofins | [4 to 6-month Internship – Digital Transformation &amp; IT Deployment](https://jobs.smartrecruiters.com/Eurofins/744000168747589) | Nantes, France | 23 Dec |
 | GetVocal AI | [AI Agent Engineer Intern - Portugal (Estágio IEFP)](https://apply.workable.com/j/42F79B2FE8) | Lisbon, Portugal | 23 Dec |
 | Hcompany | [Graduation Internship, Research Team (MSc, PhD)](https://jobs.ashbyhq.com/hcompany/b9eedcf9-d5cd-4ded-8fb3-86234c78f0b1) | Hybrid Paris, France | 23 Dec |
-| Hcompany | [Research Intern (PhD)](https://jobs.ashbyhq.com/hcompany/117be4d8-f8d9-4483-915d-55482f2280f1) | Hybrid London, United Kingdom | 23 Dec |
-| Hcompany | [Research Intern (PhD), Reinforcement Learning Team](https://jobs.ashbyhq.com/hcompany/68f79328-6531-4b87-aafa-bb0b860b344f) | Hybrid London, United Kingdom | 23 Dec |
+| Hcompany | [Research Intern (PhD), Reinforcement Learning](https://jobs.ashbyhq.com/hcompany/68f79328-6531-4b87-aafa-bb0b860b344f) | Hybrid London, United Kingdom | 23 Dec |
+| Hcompany | [Research Intern (PhD), Safety and Alignment](https://jobs.ashbyhq.com/hcompany/117be4d8-f8d9-4483-915d-55482f2280f1) | Hybrid London, United Kingdom | 23 Dec |
 | Kings League | [Internship – Branded Content &amp; AI](https://kosmos.teamtailor.com/jobs/8940897-internship-branded-content-ai) | Barcelona, Spain | 23 Dec |
 | Kings League | [Internship – Broadcast AI &amp; Automation](https://kosmos.teamtailor.com/jobs/8940948-internship-broadcast-ai-automation) | Barcelona, Spain | 23 Dec |
 | Kings League | [Internship – Business Intelligence, Sponsorship &amp; Market Intelligence](https://kosmos.teamtailor.com/jobs/8941012-internship-business-intelligence-sponsorship-market-intelligence) | Barcelona, Spain | 23 Dec |
@@ -172,7 +176,6 @@ The title is in English, but the job may still ask for the local language. Check
 | Bosch Group | [Extracurricular Internship: Sales Operations Support (f/m/div.)](https://jobs.smartrecruiters.com/BoschGroup/744000167415849) | Lisboa, Portugal | 16 Dec |
 | Campus Private Job Board | [2027 American University of Kyiv Internship](https://job-boards.greenhouse.io/private_board/jobs/6296376004) | Dublin, Ireland | 16 Dec |
 | Celonis | [Talent Acquisition Coordinator Graduated Internship (12 months)](https://job-boards.greenhouse.io/celonis/jobs/8221058003?gh_jid=8221058003) | Madrid, Spain | 16 Dec |
-| Climeworks | [Procurement Intern (80-100%)](https://climeworks.recruitee.com/o/procurement-intern-80-100) | Zurich, Switzerland | 16 Dec |
 | Continental | [Mandatory Internship – People and Culture Development / Learning Team - REF101402T](https://jobs.smartrecruiters.com/Continental/744000167394105) | Hannover, Germany | 16 Dec |
 | Emma Sleep | [Production Process Intern](https://jobs.lever.co/emma-sleep/145ad32c-e0b1-4ef9-8c11-b7175ab26400) | Lisbon, Portugal | 16 Dec |
 | Eurofins | [Internship in Group Internal Audit (IT &amp; Automation)](https://jobs.smartrecruiters.com/Eurofins/744000167388599) | Katowice, Poland | 16 Dec |
@@ -203,7 +206,6 @@ The title is in English, but the job may still ask for the local language. Check
 | Wiremind | [Pre-Sales Operations (M/F) - Internship - Paris](https://wiremind-1714146283.teamtailor.com/jobs/8895654-pre-sales-operations-m-f-internship-paris) | Paris, France | 16 Dec |
 | Wolt - English | [Software Engineering Summer Internship 2027 (Helsinki)](https://job-boards.greenhouse.io/wolt/jobs/8414461) | Helsinki, Finland | 16 Dec |
 | 10x Value Partners GmbH | [Founders Associate Intern (m/f/d)](https://jobs.smartrecruiters.com/10xValuePartnersGmbH/744000167274809) | Berlin, Germany, remote | 15 Dec |
-| AccorCorpo | [Corporate Communications Intern (F/M/X)](https://jobs.smartrecruiters.com/AccorCorpo/744000167229129) | Issy-les-Moulineaux, France | 15 Dec |
 | AccorCorpo | [Data &amp; HRIS – Employee Central Core HR — Internship F/M/X](https://jobs.smartrecruiters.com/AccorCorpo/744000167137761) | Issy-les-Moulineaux, France | 15 Dec |
 | AccorHotel | [Guest Relations Intern H/F/X - Septembre 2027](https://jobs.smartrecruiters.com/AccorHotel/744000167220679) | Brussels, Belgium | 15 Dec |
 | Adsmurai | [Marketing &amp; Events Intern](https://adsmurai.teamtailor.com/jobs/8888063-marketing-events-intern) | Barcelona, Spain | 15 Dec |
@@ -249,7 +251,6 @@ The title is in English, but the job may still ask for the local language. Check
 | Bosch Group | [Internship Product Management Chassis](https://jobs.smartrecruiters.com/BoschGroup/744000166930595) | Karlsruhe, Germany | 14 Dec |
 | Boskalis | [Intern Communication and Content Creation](https://jobs.smartrecruiters.com/Boskalis/744000166909149) | Papendrecht, Netherlands | 14 Dec |
 | Celonis | [Graduated Internship Global Customer Transformation (12 months)](https://job-boards.greenhouse.io/celonis/jobs/8209193003?gh_jid=8209193003) | Madrid, Spain | 14 Dec |
-| Climeworks | [Intern in Carbon dioxide removals (CDR) verification (80-100%)](https://climeworks.recruitee.com/o/intern-in-carbon-dioxide-removals-cdr-verification-80-100) | Zurich, Switzerland | 14 Dec |
 | Colliers International EMEA | [Internship Valuations \| Rotterdam](https://jobs.smartrecruiters.com/ColliersInternationalEMEA/744000166887989) | Rotterdam, Netherlands | 14 Dec |
 | Constanter Philanthropy Services | [Prompt Engineer and AI Solutions Intern](https://jobs.smartrecruiters.com/ConstanterPhilanthropyServices/744000166934739) | Amsterdam, Netherlands | 14 Dec |
 | Deezer | [Talent Development Operations Intern (m/f/d)](https://deezer.teamtailor.com/jobs/8883647-talent-development-operations-intern-m-f-d) | Paris, France | 14 Dec |
@@ -297,7 +298,6 @@ The title is in English, but the job may still ask for the local language. Check
 | Asana | [Software Engineer Intern](https://www.asana.com/jobs/apply/8443434?gh_jid=8443434) | Reykjavík, Iceland | 10 Dec |
 | Bosch Group | [Internship Venture Capital Investment Analysis – Deep Tech](https://jobs.smartrecruiters.com/BoschGroup/744000166474942) | Frankfurt am Main, Germany | 10 Dec |
 | Bosch Group | [Sales Support Internship](https://jobs.smartrecruiters.com/BoschGroup/744000166448719) | Torino, Italy | 10 Dec |
-| Bosch Group | [Undergraduate Placement Year 2027 Fleet &amp; Field Administrator (Internship)](https://jobs.smartrecruiters.com/BoschGroup/744000166426639) | Worcester, United Kingdom | 10 Dec |
 | Bybit | [EU Legal Intern](https://job-boards.eu.greenhouse.io/bybit/jobs/5073257101) | Vienna, Austria | 10 Dec |
 | Control Risks | [Control Risks Summer 2027 Consulting Internship Programme - Applications Open](https://apply.workable.com/j/F459106615) | London, United Kingdom | 10 Dec |
 | Dropbox | [Global Collections Analyst Intern (Summer 2027)](https://jobs.dropbox.com/listing/8471857?gh_jid=8471857) | Remote - Ireland, Ireland, remote | 10 Dec |
@@ -362,6 +362,7 @@ The title is in English, but the job may still ask for the local language. Check
 | TeamViewer Germany GmbH | [Intern, Customer Support Operations](https://careers.teamviewer.com/jobs/8853932-intern-customer-support-operations) | Göppingen, Germany | 8 Dec |
 | TRIGO | [Automotive Quality Department Intern (Chinese Speaking)](https://jobs.smartrecruiters.com/Trigo/744000165925354) | Budapest, Hungary | 8 Dec |
 | Unleash | [Summer Internship - Tech](https://unleash-amby.teamtailor.com/jobs/8853688-summer-internship-tech) | Oslo, Norway | 8 Dec |
+| Flyability | [Methods Engineer Intern](https://apply.workable.com/j/CF784E6FCB) | Paudex, Switzerland | 7 Dec |
 | Harmattan Ai | [HR Ops Intern](https://jobs.ashbyhq.com/harmattan-ai/3a6aaa01-226a-40e2-807d-6e4f640b4807) | Paris +1, France | 7 Dec |
 | JACOBS DOUWE EGBERTS | [Data &amp; AI Business Graduation Internship (WO Master) \| Sales Excellence NL](https://jobs.smartrecruiters.com/JACOBSDOUWEEGBERTS/744000165782533) | Utrecht, Netherlands | 7 Dec |
 | KnowBe4 | [Demand Generation Intern (Fluent in German)(Located in Berlin)](https://job-boards.greenhouse.io/knowbe4/jobs/8970708002) | Berlin, Germany | 7 Dec |
@@ -516,20 +517,8 @@ The title is in English, but the job may still ask for the local language. Check
 | revel8 GmbH | [Customer Strategy &amp; Operations Intern (all genders)](https://revel8.jobs.personio.com/job/2907552) | Munich, Germany | 26 Nov |
 | TEAM LEWIS | [PR Internship](https://teamlewis.teamtailor.com/jobs/8801826-pr-internship) | London, United Kingdom | 26 Nov |
 | Wiremind | [Data Engineer (M/F) - Internship - Paris](https://wiremind-1714146283.teamtailor.com/jobs/8800469-data-engineer-m-f-internship-paris) | Paris, France | 26 Nov |
-| AccorCorpo | [Intern Communications for Premium Brands F/M/X](https://jobs.smartrecruiters.com/AccorCorpo/744000163645734) | Issy-les-Moulineaux, France | 25 Nov |
-| Amsterdam Music Harbour | [Internship Marketing &amp; Operations - ADA](https://spinninrecordsandwmgbenelux.recruitee.com/o/internship-marketing-operations-ada) | Amsterdam, Netherlands | 25 Nov |
-| Amsterdam Music Harbour | [Internship Sync &amp; Licences - Warner Chappell](https://spinninrecordsandwmgbenelux.recruitee.com/o/internship-sync-licences-warner-chappell-1) | Amsterdam, Netherlands | 25 Nov |
-| Aptura | [LBS Winter Intern](https://jobs.ashbyhq.com/aptura/0c0de1af-340e-4442-a5c4-a82792771480) | London, United Kingdom | 25 Nov |
-| Aumovio | [Mandatory Internship - Application Engineering Excellence – Power BI and efficiency expert](https://jobs.smartrecruiters.com/Aumovio/744000163674749) | Lindau (Bodensee), Germany | 25 Nov |
-| Autorola Group Polska | [Internal Sales Intern - Autorola Marketplace](https://autorolapoland.teamtailor.com/jobs/8796743-internal-sales-intern-autorola-marketplace) | Warsaw, Poland | 25 Nov |
-| Bertelsmann-Jobs | [Graphic Design Intern (m/w/d)](https://jobs.smartrecruiters.com/Bertelsmann-Jobs/744000163691299) | Köln, Germany | 25 Nov |
-| DM Technologies GmbH | [Partnerships Intern - German Speaking](https://platoapp.jobs.personio.com/job/2904931) | Berlin, Germany | 25 Nov |
-| ID-ware International B.V. | [Internship Open Application](https://id-ware.jobs.personio.com/job/2904925) | Hybrid NL +1, Netherlands | 25 Nov |
-| Lio | [AI Implementation Associate – Internship (all genders)](https://jobs.ashbyhq.com/lio/54c3ae5d-de24-421e-ab5e-5f690993f491) | Munich Office, Germany | 25 Nov |
-| The Nunatak Group GmbH | [Internship Human Resources](https://nunatak.jobs.personio.de/job/2905920) | München, Germany | 25 Nov |
-| Unit4 | [Finance FP&amp;A Internship](https://jobs.smartrecruiters.com/Unit44/744000163669399) | Lisbon, Portugal | 25 Nov |
 
-## Working student jobs (134)
+## Working student jobs (130)
 
 | Company | Role | Where | Posted |
 |---|---|---|---|
@@ -663,7 +652,3 @@ The title is in English, but the job may still ask for the local language. Check
 | SAP IT Business Systeme | [Working Student (f/m/d) – Experience Center Munich: Operations &amp; Content Specialist](https://jobs.smartrecruiters.com/SAPITBusinessSysteme/744000163977098) | Garching, Germany | 27 Nov |
 | WTV Vogel &amp; Partner GmbH Steuerberatungsgese… | [Working Student (m/f/d) Group Communications &amp; Marketing (Start Immediately)](https://neuplaner.jobs.personio.com/job/2909714) | Berlin, Germany | 27 Nov |
 | One Mobility | [Working Student (m/f/d) Catena-X Project Management &amp; Implementation](https://onemobility.recruitee.com/o/werkstudentin-mwd-catena-x-projektmanagement-implementierung) | Reutlingen, Germany | 26 Nov |
-| Ariesglobal | [GroupCo - GTM working student](https://jobs.ashbyhq.com/ariesglobal/2294dc37-db52-4205-b9e5-a43d72e83b67) | London, United Kingdom | 25 Nov |
-| Avaloq | [Working Student - Tax Services (12 months)](https://jobs.smartrecruiters.com/Avaloq1/744000163659999) | Berlin +1, Germany | 25 Nov |
-| GoodBytz GmbH | [Working Student \| Produktion &amp; Inbetriebnahme (all genders)](https://goodbytz.jobs.personio.de/job/2905196) | Hamburg, Germany | 25 Nov |
-| Se3 | [Design Working Student / Intern](https://jobs.ashbyhq.com/se3/ec3cdffe-3f5f-42df-9241-d9a0556d6e04) | Munich, Germany | 25 Nov |

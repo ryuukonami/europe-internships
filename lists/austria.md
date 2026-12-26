@@ -1,6 +1,6 @@
 # Internships in Austria
 
-[← All countries](../README.md) · Updated 25 December 2026 · 46 roles posted in the last 30 days
+[← All countries](../README.md) · Updated 26 December 2026 · 45 roles posted in the last 30 days
 
 ## Internships (42)
 
@@ -49,11 +49,10 @@
 | Red Bull | [Internship International Q-Commerce](https://jobs.smartrecruiters.com/RedBull/744000164306409) | Elsbethen | 30 Nov |
 | Red Bull | [Internship AI Product](https://jobs.smartrecruiters.com/RedBull/744000164026999) | Elsbethen | 27 Nov |
 
-## Working student jobs (4)
+## Working student jobs (3)
 
 | Company | Role | Where | Posted |
 |---|---|---|---|
 | SAP IT Business Systeme | [Working Student - Customer Evolution Program (f/m/d) - Austria](https://jobs.smartrecruiters.com/SAPITBusinessSysteme/744000168191858) | Vienna | 21 Dec |
 | Red Bull | [Working Student Knowledge Management](https://jobs.smartrecruiters.com/RedBull/744000167881339) | Elsbethen | 18 Dec |
 | Red Bull | [Working Student Manufacturing](https://jobs.smartrecruiters.com/RedBull/744000167707859) | Elsbethen | 17 Dec |
-| Gusti Leder GmbH | [Verkäuferin (m/w/d) - Werkstudent](https://gustileder.recruitee.com/o/verkauferin-mwd-werkstudent-9) | Salzburg | 25 Nov |

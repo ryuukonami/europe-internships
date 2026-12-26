@@ -1,6 +1,6 @@
 # Internships in Croatia
 
-[← All countries](../README.md) · Updated 25 December 2026 · 1 roles posted in the last 30 days
+[← All countries](../README.md) · Updated 26 December 2026 · 1 roles posted in the last 30 days
 
 ## Working student jobs (1)
 

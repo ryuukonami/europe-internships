@@ -1,11 +1,12 @@
 # Internships in France
 
-[← All countries](../README.md) · Updated 25 December 2026 · 667 roles posted in the last 30 days
+[← All countries](../README.md) · Updated 26 December 2026 · 641 roles posted in the last 30 days
 
-## Internships (667)
+## Internships (641)
 
 | Company | Role | Where | Posted |
 |---|---|---|---|
+| AccorCorpo | [Corporate Communications Intern F/M/X](https://jobs.smartrecruiters.com/AccorCorpo/744000168973599) | Issy-les-Moulineaux | 25 Dec |
 | AbbVie | [Stagiaire Assurance Qualité, Production – H/F (6 mois)](https://jobs.smartrecruiters.com/AbbVie/3743990017618406) | Annecy | 24 Dec |
 | ALTAREA | [Stage – Conseiller Commercial Immobilier – F/H](https://jobs.smartrecruiters.com/ALTAREA/744000168868639) | Paris | 24 Dec |
 | ALTAREA | [Stage Chargé(e) de Communication Digitale &amp; Formation F/H.](https://jobs.smartrecruiters.com/ALTAREA/744000168866370) | Paris | 24 Dec |
@@ -247,10 +248,8 @@
 | Wiremind | [Pre-Sales Operations (M/F) - Internship - Paris](https://wiremind-1714146283.teamtailor.com/jobs/8895654-pre-sales-operations-m-f-internship-paris) | Paris | 16 Dec |
 | Wiremind | [Product Operations (H/F) - Stage - Paris](https://wiremind-1714146283.teamtailor.com/jobs/8898911-product-operations-h-f-stage-paris) | Paris | 16 Dec |
 | Wiremind | [Software Engineer (H/F) - Stage - Paris](https://wiremind-1714146283.teamtailor.com/jobs/8895825-software-engineer-h-f-stage-paris) | Paris | 16 Dec |
-| AccorCorpo | [Corporate Communications Intern (F/M/X)](https://jobs.smartrecruiters.com/AccorCorpo/744000167229129) | Issy-les-Moulineaux | 15 Dec |
 | AccorCorpo | [Data &amp; HRIS – Employee Central Core HR — Internship F/M/X](https://jobs.smartrecruiters.com/AccorCorpo/744000167137761) | Issy-les-Moulineaux | 15 Dec |
 | AccorCorpo | [Data &amp; SIRH – Employee Central Core HR — Stage F/H/X](https://jobs.smartrecruiters.com/AccorCorpo/744000167137215) | Issy-les-Moulineaux | 15 Dec |
-| AccorHotel | [STAGE EN REVENUE MANAGEMENT H/F](https://jobs.smartrecruiters.com/AccorHotel/744000167128009) | Marseille | 15 Dec |
 | ALTEN | [Stage Innovation : Ingénieur Génie Logiciel / Fullstack](https://jobs.smartrecruiters.com/ALTEN/744000167257459) | Toulouse +1 | 15 Dec |
 | Artelia | [Stage Ingénieur / Ingénieure HVAC](https://jobs.smartrecruiters.com/Artelia/744000167198645) | Pierrelatte | 15 Dec |
 | ASSYSTEM | [Ingénierie commerciale &amp; Conseil en transformation digitale - Stage H/F](https://jobs.smartrecruiters.com/ASSYSTEM/744000167261346) | Courbevoie | 15 Dec |
@@ -625,7 +624,6 @@
 | Veoneer France Safety Systems | [Stage Technicien Logistique – Projet conditionnements f/h](https://veoneerfr.teamtailor.com/jobs/8807885-stage-technicien-logistique-projet-conditionnements-f-h) | Saint-Étienne-du-Rouvray | 27 Nov |
 | Welcome to the Jungle | [Intern - Financial Controller - Paris](https://job-boards.greenhouse.io/artefactjobs/jobs/8964063002) | 9th arrondissement of Paris | 27 Nov |
 | ALTAREA | [STAGE - Chargé de Relation Client / Gestion Locative - F/H](https://jobs.smartrecruiters.com/ALTAREA/744000163872089) | Lyon | 26 Nov |
-| ALTEN | [STAGE - Consultant RSE (H/F)](https://jobs.smartrecruiters.com/ALTEN/744000163865144) | Toulouse | 26 Nov |
 | ALTEN | [Stage Innovation : Ingénieur Systèmes autonomes coopératifs](https://jobs.smartrecruiters.com/ALTEN/744000163870488) | Sèvres | 26 Nov |
 | Artelia | [Stage de fin d'études - Maitrise d’œuvre d’exécution](https://jobs.smartrecruiters.com/Artelia/744000163868819) | Tassin-la-Demi-Lune | 26 Nov |
 | Artelia | [Stage de fin d’études – Ingénieur / Ingénieure en bâtiments durables - Matériaux biosourcés](https://jobs.smartrecruiters.com/Artelia/744000163908834) | Saint-Herblain | 26 Nov |
@@ -649,27 +647,3 @@
 | Ubisoft | [Stage - 6 mois - Level Artist (F/H/NB) \[AAA Project\] - Janvier 2027](https://jobs.smartrecruiters.com/Ubisoft2/744000163854970) | Annecy | 26 Nov |
 | Ubisoft | [Stage - 6 mois - Level Designer (F/H/NB) \[AAA Project\] - Janvier 2027](https://jobs.smartrecruiters.com/Ubisoft2/744000163855239) | Annecy | 26 Nov |
 | Wiremind | [Data Engineer (M/F) - Internship - Paris](https://wiremind-1714146283.teamtailor.com/jobs/8800469-data-engineer-m-f-internship-paris) | Paris | 26 Nov |
-| AccorCorpo | [Assistant Pricing Manager - Stage (F/H/X)](https://jobs.smartrecruiters.com/AccorCorpo/744000163732301) | Paris | 25 Nov |
-| AccorCorpo | [Intern Communications for Premium Brands F/M/X](https://jobs.smartrecruiters.com/AccorCorpo/744000163645734) | Issy-les-Moulineaux | 25 Nov |
-| AccorCorpo | [Revenue Manager - Stage (F/H/X)](https://jobs.smartrecruiters.com/AccorCorpo/744000163731299) | Paris | 25 Nov |
-| AccorCorpo | [Stagiaire Communication Marques Premium F/H/X](https://jobs.smartrecruiters.com/AccorCorpo/744000163644285) | Issy-les-Moulineaux | 25 Nov |
-| ALTEN | [Stage Innovation : Ingénieur Génie logiciel / Blockchain cryptologie](https://jobs.smartrecruiters.com/ALTEN/744000163688810) | Rennes | 25 Nov |
-| ALTEN | [Stage Innovation : Ingénieur Réalité Etendue](https://jobs.smartrecruiters.com/ALTEN/744000163632218) | Sèvres | 25 Nov |
-| Asobostudio | [Stage\_Character Artist H/F (Projet narratif non annoncé)](https://jobs.eu.lever.co/asobostudio/01a03eb6-bccb-4da4-bce3-fbf48867788f) | Bordeaux | 25 Nov |
-| BOCCARD | [Stagiaire Ingénieur Informatique IA / Développement (H/F)](https://jobs.smartrecruiters.com/BOCCARD/744000163707407) | Montauban de Bretagne | 25 Nov |
-| Brut. France | [Stagiaire Assistant.e Planning Stratégique - 6 mois](https://brutfrance.teamtailor.com/jobs/8796593-stagiaire-assistant-e-planning-strategique-6-mois) | Paris | 25 Nov |
-| Egis Group | [Ingénieur environnement - Stage (H/F)](https://jobs.smartrecruiters.com/egisgroup/744000163681089) | Montreuil | 25 Nov |
-| Egis Group | [Ingénieur Structure - Stage (H/F)](https://jobs.smartrecruiters.com/egisgroup/744000163680308) | Montreuil | 25 Nov |
-| Egis Group | [Stage 3A - Ingénieur d'Appels d'Offres - Infrastructure de Transports H/F](https://jobs.smartrecruiters.com/egisgroup/744000163621310) | Lyon | 25 Nov |
-| Fuga Family | [STAGE – CHARGÉ(E) DE MARKETING DIGITAL, ACQUISITION &amp; CRM (H/F)](https://fugafamily.teamtailor.com/jobs/8793171-stage-charge-e-de-marketing-digital-acquisition-crm-h-f) | Paris | 25 Nov |
-| Institut Mines-Télécom | [Stage de recherche : la place des SHS dans la recherche en école d’ingénieurs](https://institutminestelecom.recruitee.com/o/stage-de-recherche-la-place-des-shs-dans-la-recherche-en-ecole-dingenieurs) | Villeneuve d'Ascq | 25 Nov |
-| MET Group | [Stage Opérations (H/F) - MET France](https://jobs.smartrecruiters.com/METGroup/744000163651489) | Lyon | 25 Nov |
-| NETEXIAL SAS | [Stagiaire Assistant Transport - H/F](https://jobs.smartrecruiters.com/NETEXIALSAS/744000163688409) | BOULOGNE BILLANCOURT | 25 Nov |
-| Sopra Steria | [Stage - Consultant Stratégie des Paiements - Services Financiers - Courbevoie](https://jobs.smartrecruiters.com/SopraSteria1/744000163711928) | Courbevoie | 25 Nov |
-| Sopra Steria | [Stage – Étude et mise en place d'une solution de système de fichiers partagé pour un cluster Kubernetes - Spa…](https://jobs.smartrecruiters.com/SopraSteria1/744000163639757) | Toulouse | 25 Nov |
-| Talan | [Stage de fin d'études - Consultant IT - Transports &amp; Mobilités (H/F)](https://jobs.smartrecruiters.com/Talan/744000163682405) | Paris | 25 Nov |
-| Talan | [Stage de fin d'études - Consultant - Banque (H/F)](https://jobs.smartrecruiters.com/Talan/744000163682494) | Paris | 25 Nov |
-| Talan | [Stage de fin d'études - Consultant IT– Assurance &amp; Santé (H/F)](https://jobs.smartrecruiters.com/Talan/744000163682030) | Paris | 25 Nov |
-| Talan | [Stage de fin d'études - Consultant technico-fonctionnel Octave Attune EAM (H/F)](https://jobs.smartrecruiters.com/Talan/744000163684409) | Paris | 25 Nov |
-| VusionGroup SA | [Stage - Chargé(e) de missions auprès de la Direction EMEA - 6 mois (Janvier/Février 2027)](https://jobs.smartrecruiters.com/VusionGroupSA/744000163675032) | Nanterre | 25 Nov |
-| WPP Media | [Stage Consultant Stratégie, Transformation &amp; E-learning](https://job-boards.greenhouse.io/wppmedia/jobs/5494312008) | Paris | 25 Nov |

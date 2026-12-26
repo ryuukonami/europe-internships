@@ -1,8 +1,8 @@
 # Internships in Portugal
 
-[← All countries](../README.md) · Updated 25 December 2026 · 22 roles posted in the last 30 days
+[← All countries](../README.md) · Updated 26 December 2026 · 21 roles posted in the last 30 days
 
-## Internships (22)
+## Internships (21)
 
 | Company | Role | Where | Posted |
 |---|---|---|---|
@@ -27,4 +27,3 @@
 | Unit4 | [People Experience Advisor Intern](https://jobs.smartrecruiters.com/Unit44/744000165290069) | Lisbon | 4 Dec |
 | Delivery Hero | [Intern Sales Top Accounts North Portugal](https://jobs.smartrecruiters.com/deliveryhero/744000165086369) | Porto | 3 Dec |
 | SIXT | [Intern Accounts Receivable (m/f/d) - French speaker](https://jobs.smartrecruiters.com/sixt/744000165003939) | Lisbon | 3 Dec |
-| Unit4 | [Finance FP&amp;A Internship](https://jobs.smartrecruiters.com/Unit44/744000163669399) | Lisbon | 25 Nov |

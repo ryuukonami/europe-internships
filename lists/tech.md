@@ -1,13 +1,14 @@
 # Tech internships in Europe
 
-[← All countries](../README.md) · Updated 25 December 2026 · 293 roles posted in the last 30 days
+[← All countries](../README.md) · Updated 26 December 2026 · 291 roles posted in the last 30 days
 
 Software, data, AI, IT and security roles, picked by their title.
 
-## Internships (229)
+## Internships (226)
 
 | Company | Role | Where | Posted |
 |---|---|---|---|
+| Clera | [AI Engineering Intern](https://jobs.ashbyhq.com/Clera/dffbd50d-bd50-4a83-aa13-d36567d89c48) | Munich, Germany | 25 Dec |
 | Eurofins | [Stage - Ingénieur Informatique / Business Analyst (H/F) - Nantes (44)](https://jobs.smartrecruiters.com/Eurofins/744000168896309) | Nantes, France | 24 Dec |
 | Lemrock | [AI R&amp;D (Intern)](https://jobs.ashbyhq.com/lemrock/06a7236b-7805-418e-be02-7919025b03eb) | Paris, France | 24 Dec |
 | MILLIADES | [Stage logiciel : Mise en conformité Cyber Resilience Act H/F](https://careers.milliades.com/o/stage-logiciel-mise-en-conformite-cyber-resilience-act-hf-9) | Lyon, France | 24 Dec |
@@ -233,12 +234,8 @@ Software, data, AI, IT and security roles, picked by their title.
 | Celonis | [Intern Demo Experience &amp; Applied AI](https://job-boards.greenhouse.io/celonis/jobs/8208057003?gh_jid=8208057003) | Madrid, Spain | 26 Nov |
 | revel8 GmbH | [Applied AI Intern – Go-to-Market (all genders)](https://revel8.jobs.personio.com/job/2909009) | Munich, Germany | 26 Nov |
 | Wiremind | [Data Engineer (M/F) - Internship - Paris](https://wiremind-1714146283.teamtailor.com/jobs/8800469-data-engineer-m-f-internship-paris) | Paris, France | 26 Nov |
-| BOCCARD | [Stagiaire Ingénieur Informatique IA / Développement (H/F)](https://jobs.smartrecruiters.com/BOCCARD/744000163707407) | Montauban de Bretagne, France | 25 Nov |
-| Lio | [AI Implementation Associate – Internship (all genders)](https://jobs.ashbyhq.com/lio/54c3ae5d-de24-421e-ab5e-5f690993f491) | Munich Office, Germany | 25 Nov |
-| Talan | [Stage de fin d'études - Consultant IT - Transports &amp; Mobilités (H/F)](https://jobs.smartrecruiters.com/Talan/744000163682405) | Paris, France | 25 Nov |
-| Talan | [Stage de fin d'études - Consultant IT– Assurance &amp; Santé (H/F)](https://jobs.smartrecruiters.com/Talan/744000163682030) | Paris, France | 25 Nov |
 
-## Working student jobs (64)
+## Working student jobs (65)
 
 | Company | Role | Where | Posted |
 |---|---|---|---|
@@ -249,6 +246,7 @@ Software, data, AI, IT and security roles, picked by their title.
 | TRUSTEQ GmbH | [Cloud &amp; Software Engineering Working Student (m/w/d)](https://trusteq-gmbh.jobs.personio.de/job/2948791) | Köln, Germany | 23 Dec |
 | TRUSTEQ GmbH | [Cybersecurity &amp; AI Intern / Working Student (m/w/d)](https://trusteq-gmbh.jobs.personio.de/job/2948796) | München, Germany | 23 Dec |
 | TYTAN Technologies GmbH | [Working Student – Data Engineering &amp; MLOps (m/f/d)](https://tytantechnologiesgmbh.recruitee.com/o/working-student-data-engineering-mlops-mfd) | Munich, Germany | 23 Dec |
+| Blinqx | [Werkstudent Legal AI: breng AI naar de advocatuur](https://blinqx.teamtailor.com/jobs/8933804-werkstudent-legal-ai-breng-ai-naar-de-advocatuur) | Amsterdam, Netherlands | 22 Dec |
 | MPC Münchmeyer Petersen &amp; Co. GmbH | [Working Student Software Engineer AI Products (m/w/d)](https://mpcm.jobs.personio.com/job/2948607) | Hamburg, Germany | 22 Dec |
 | Sopra Steria | [Werkstudent AI Consulting &amp; Business Development Public Sector (m/w/d)](https://jobs.smartrecruiters.com/SopraSteria1/744000168529899) | bundesweit, Germany | 22 Dec |
 | Sopra Steria | [Werkstudent KI-Engineering im Public Sector (m/w/d)](https://jobs.smartrecruiters.com/SopraSteria1/744000168556809) | bundesweit, Germany | 22 Dec |

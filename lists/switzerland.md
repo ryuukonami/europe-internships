@@ -1,8 +1,8 @@
 # Internships in Switzerland
 
-[← All countries](../README.md) · Updated 25 December 2026 · 49 roles posted in the last 30 days
+[← All countries](../README.md) · Updated 26 December 2026 · 48 roles posted in the last 30 days
 
-## Internships (48)
+## Internships (47)
 
 | Company | Role | Where | Posted |
 |---|---|---|---|
@@ -23,13 +23,11 @@
 | Hôpitaux Universitaires de Genève | [Stage au sein de la Direction des Soins – Gestion de la Douleur - 80% à 100%](https://jobs.smartrecruiters.com/HUG/744000167617739) | Genève | 17 Dec |
 | Hôpitaux Universitaires de Genève | [Stage Master - Conception d'un système de contrôle des routines et de pilotage visuel de la prévention - 80%…](https://jobs.smartrecruiters.com/HUG/744000167620949) | Genève | 17 Dec |
 | Wüest Partner | [Praktikum Real Estate Consulting 80-100%, 6 Monate (w/m/d)](https://jobs.smartrecruiters.com/wuestpartner/744000167631749) | Zürich | 17 Dec |
-| Climeworks | [Procurement Intern (80-100%)](https://climeworks.recruitee.com/o/procurement-intern-80-100) | Zurich | 16 Dec |
 | Hôpitaux Universitaires de Genève | [Stage Organisation d’évènements et coordination de projets - 80% à 100%](https://jobs.smartrecruiters.com/HUG/744000167383209) | Genève | 16 Dec |
 | SYNTEGON | [Praktikum - Global Knowledge Management (m/w/d)](https://jobs.smartrecruiters.com/SYNTEGON/744000167428009) | Beringen | 16 Dec |
 | Harmattan Ai | [Machine Learning Engineer Intern - Computer Vision](https://jobs.ashbyhq.com/harmattan-ai/8050180e-047d-4b10-af6f-d4a33d8ba21f) | Lausanne | 15 Dec |
 | Harmattan Ai | [Research Engineer Intern - ISR Coverage](https://jobs.ashbyhq.com/harmattan-ai/a8d15c0f-c3b2-41ef-a370-353000e67c1a) | Lausanne +1 | 15 Dec |
 | Harmattan Ai | [Research Engineer Intern - Swarm Mission Planning](https://jobs.ashbyhq.com/harmattan-ai/da59ca32-d682-4797-9f55-97e772b1cb4b) | Lausanne +1 | 15 Dec |
-| Climeworks | [Intern in Carbon dioxide removals (CDR) verification (80-100%)](https://climeworks.recruitee.com/o/intern-in-carbon-dioxide-removals-cdr-verification-80-100) | Zurich | 14 Dec |
 | Hôpitaux Universitaires de Genève | [Stage de Master - Contribution à la conception et à la mise en place d'une GED SharePoint - 80%](https://jobs.smartrecruiters.com/HUG/744000166940617) | Genève | 14 Dec |
 | Kolmar Group AG | [Internship Administration (up to 6 months)](https://kolmargroup.jobs.personio.com/job/2933730) | Zug | 14 Dec |
 | Hôpitaux Universitaires de Genève | [Stage en ingénierie des flux et des organisations – 100%](https://jobs.smartrecruiters.com/HUG/744000166434552) | Genève | 10 Dec |
@@ -39,6 +37,7 @@
 | Hôpitaux Universitaires de Genève | [Stage Data Analyst – Migration de tableaux de bord vers Qlik Sense - 100%](https://jobs.smartrecruiters.com/HUG/744000165943279) | Genève | 8 Dec |
 | Swiss Medical Network | [Praktikantin/Praktikant für Pflegezentrum (Einsatz 6-12 Monate) - Pflegezentrum](https://jobs.smartrecruiters.com/SwissMedicalNetwork1/744000166013340) | Zofingen | 8 Dec |
 | Climate Action Accelerator | [STAGIAIRE FUNDRAISING &amp; PARTENARIATS (6–9 mois)](https://caa.recruitee.com/o/stagiaire-fundraising-partenariats-69-mois) | Genève | 7 Dec |
+| Flyability | [Methods Engineer Intern](https://apply.workable.com/j/CF784E6FCB) | Paudex | 7 Dec |
 | Hôpitaux Universitaires de Genève | [Stage – Responsabilité sociale et environnementale (RSE) - 80% à 100%](https://jobs.smartrecruiters.com/HUG/744000165184910) | Genève | 4 Dec |
 | AFRY | [Praktikant:in Wasser &amp; Abwasser 80-100% - Zürich](https://jobs.smartrecruiters.com/AFRY/744000165076290) | Zürich | 3 Dec |
 | StepStone Group | [2027 Product Management and Investor Relations Intern](https://www.stepstonegroup.com/current-opportunities/?gh_jid=8438276) | Zurich | 2 Dec |

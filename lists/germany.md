@@ -1,11 +1,12 @@
 # Internships in Germany
 
-[← All countries](../README.md) · Updated 25 December 2026 · 739 roles posted in the last 30 days
+[← All countries](../README.md) · Updated 26 December 2026 · 721 roles posted in the last 30 days
 
-## Internships (328)
+## Internships (318)
 
 | Company | Role | Where | Posted |
 |---|---|---|---|
+| Clera | [AI Engineering Intern](https://jobs.ashbyhq.com/Clera/dffbd50d-bd50-4a83-aa13-d36567d89c48) | Munich | 25 Dec |
 | Aumovio | [Praktikum - Wirtschaftsrecht (International HR, Arbeitsrecht &amp; Corporate Governance)](https://jobs.smartrecruiters.com/Aumovio/744000168728610) | Regensburg | 23 Dec |
 | Bertelsmann-Jobs | [Praktikum im Bereich Kommunikation und Events (m/w/d)](https://jobs.smartrecruiters.com/Bertelsmann-Jobs/744000168711378) | Berlin | 23 Dec |
 | Bosch Group | [Freiwilliges Praktikum für Absolventen (w/m/div.) für den Bereich Human Resources](https://jobs.smartrecruiters.com/BoschGroup/744000168715129) | Stuttgart | 23 Dec |
@@ -237,13 +238,8 @@
 | Axel Springer News Media National | [Praktikum Content Partnerships (m/w/d)](https://jobs.smartrecruiters.com/AxelSpringerNewsMediaNational/744000166414388) | Berlin | 10 Dec |
 | Bertelsmann-Jobs | [Praktikant\*in (m/w/d) im Bereich Übergreifende Events](https://jobs.smartrecruiters.com/Bertelsmann-Jobs/744000166407984) | München | 10 Dec |
 | Bosch Group | [Internship Venture Capital Investment Analysis – Deep Tech](https://jobs.smartrecruiters.com/BoschGroup/744000166474942) | Frankfurt am Main | 10 Dec |
-| Bosch Group | [Pflichtpraktikum HR Digital Content Management](https://jobs.smartrecruiters.com/BoschGroup/744000166444634) | Gerlingen | 10 Dec |
 | Bosch Group | [Pflichtpraktikum im Qualitätsmanagement](https://jobs.smartrecruiters.com/BoschGroup/744000166480669) | Waiblingen | 10 Dec |
-| Bosch Group | [Pflichtpraktikum Künstliche Intelligenz bei Bosch eBike Systems](https://jobs.smartrecruiters.com/BoschGroup/744000166436509) | Reutlingen | 10 Dec |
-| Bosch Group | [Praktikum - Projekt- &amp; Prozessmanagement](https://jobs.smartrecruiters.com/BoschGroup/744000166426329) | Bamberg | 10 Dec |
 | Bosch Group | [Praktikum im Bereich Venture-Capital-Investmentanalyse – Deep Tech (w/m/div.)](https://jobs.smartrecruiters.com/BoschGroup/744000166478340) | Frankfurt am Main | 10 Dec |
-| Bosch Group | [Praktikum im Gebäude- und Energiemanagement](https://jobs.smartrecruiters.com/BoschGroup/744000166405879) | Eisenach | 10 Dec |
-| Bosch Group | [Praktikum im Venture Capital Investment Management](https://jobs.smartrecruiters.com/BoschGroup/744000166441760) | Stuttgart | 10 Dec |
 | Rausgegangen | [PFLICHTPRAKTIKUM IM BEREICH ACCOUNT MANAGEMENT (m/w/d)](https://rausgegangen.jobs.personio.de/job/2929994) | Köln +1 | 10 Dec |
 | revel8 GmbH | [Marketing Intern – Motion Design &amp; Video (all genders)](https://revel8.jobs.personio.com/job/2930353) | Munich | 10 Dec |
 | Vyoma Gmbh | [Talent Acquisition Intern (f/m/d)](https://vyoma-gmbh.jobs.personio.de/job/2929478) | Munich +1, remote | 10 Dec |
@@ -300,6 +296,9 @@
 | Neura Robotics Gmbh | [Marketing Internship with Focus on Events (human)](https://jobs.ashbyhq.com/neura-robotics-gmbh/b0a79021-d81c-496e-83eb-97ffc00ed25c) | Metzingen / Riederich | 2 Dec |
 | STARK | [Intern - Office Manager (All Genders)](https://job-boards.eu.greenhouse.io/skdse/jobs/5057218101) | Munich +1 | 2 Dec |
 | BRAINEFFECT | [Praktikum Influencer Marketing DACH - TikTok (w/m/d)](https://job-boards.greenhouse.io/braineffectjobs/jobs/6275202004) | Berlin | 1 Dec |
+| Guess Europe Sagl | [Praktikant:in Human Resources (w/m/d)](https://apply.workable.com/j/B2A4C64E00) | Düsseldorf | 1 Dec |
+| Guess Europe Sagl | [Praktikant:in im Wholesale (w/m/d)](https://apply.workable.com/j/13C301465B) | Düsseldorf | 1 Dec |
+| Guess Europe Sagl | [Praktikant:in Marketing (w/m/d)](https://apply.workable.com/j/0346CB6868) | Düsseldorf | 1 Dec |
 | Knauf Deutschland | [Praktikum im Bereich HR Recruiting &amp; Employer Branding (m/w/d)](https://karriere.knauf.de/jobs/8819823-praktikum-im-bereich-hr-recruiting-employer-branding-m-w-d) | Iphofen | 1 Dec |
 | The Quality Group | [Intern - Business Insights &amp; Analytics Consultant (gn)](https://job-boards.eu.greenhouse.io/thequalitygroupgmbh2/jobs/5055786101) | Hamburg (hybrid) | 1 Dec |
 | The Quality Group GmbH | [Intern - Business Insights &amp; Analytics Consultant (gn)](https://job-boards.eu.greenhouse.io/thequalitygroupgmbh1/jobs/5055785101) | Hamburg (hybrid) | 1 Dec |
@@ -325,17 +324,8 @@
 | Continental Group Sector ContiTech | [Praktikum inkl. Abschluss- / Bachelorarbeit - Lackentwicklung - REF2511A](https://jobs.smartrecruiters.com/ContinentalGroupSectorContiTech/744000163864569) | Hanover | 26 Nov |
 | revel8 GmbH | [Applied AI Intern – Go-to-Market (all genders)](https://revel8.jobs.personio.com/job/2909009) | Munich | 26 Nov |
 | revel8 GmbH | [Customer Strategy &amp; Operations Intern (all genders)](https://revel8.jobs.personio.com/job/2907552) | Munich | 26 Nov |
-| Aumovio | [Mandatory Internship - Application Engineering Excellence – Power BI and efficiency expert](https://jobs.smartrecruiters.com/Aumovio/744000163674749) | Lindau (Bodensee) | 25 Nov |
-| Bertelsmann-Jobs | [Graphic Design Intern (m/w/d)](https://jobs.smartrecruiters.com/Bertelsmann-Jobs/744000163691299) | Köln | 25 Nov |
-| Bertelsmann-Jobs | [Praktikum Redaktion (w/m/d)](https://jobs.smartrecruiters.com/Bertelsmann-Jobs/744000163725337) | Bremen | 25 Nov |
-| DM Technologies GmbH | [Partnerships Intern - German Speaking](https://platoapp.jobs.personio.com/job/2904931) | Berlin | 25 Nov |
-| Jack Link's Protein Snacks | [Praktikum (m/w/d) Open Application](https://jobs.smartrecruiters.com/JackLinksProteinSnacks/744000163735357) | Ansbach | 25 Nov |
-| Lio | [AI Implementation Associate – Internship (all genders)](https://jobs.ashbyhq.com/lio/54c3ae5d-de24-421e-ab5e-5f690993f491) | Munich Office | 25 Nov |
-| Sinn Power | [Praktikum Operations &amp; Technical Support (m/w/d)](https://sinn-power.jobs.personio.de/job/2905295) | Gauting | 25 Nov |
-| Talentspring Academy Group GmbH | [Praktikant:in (m/w/d) Vertrieb &amp; Partnerakquise](https://talentspring-academy.jobs.personio.com/job/2905899) | Berlin | 25 Nov |
-| The Nunatak Group GmbH | [Internship Human Resources](https://nunatak.jobs.personio.de/job/2905920) | München | 25 Nov |
 
-## Working student jobs (411)
+## Working student jobs (403)
 
 | Company | Role | Where | Posted |
 |---|---|---|---|
@@ -454,7 +444,7 @@
 | Colliers International EMEA | [Werkstudent (m/w/d) / Praktikant (m/w/d) Industrial &amp; Logistics Investment](https://jobs.smartrecruiters.com/ColliersInternationalEMEA/744000167638099) | München | 17 Dec |
 | Drees &amp; Sommer SE | [Werkstudent (w/m/d) Innovations- und Branchenkommunikation](https://jobs.smartrecruiters.com/DreesSommerSE/744000167601599) | Stuttgart | 17 Dec |
 | Drees &amp; Sommer SE | [Werkstudent (w/m/d) Projektmanagement Hochbau](https://jobs.smartrecruiters.com/DreesSommerSE/744000167680987) | Leipzig +1 | 17 Dec |
-| Drees &amp; Sommer SE | [Werkstudent (w/m/d) Projektmanagement Infrastrukturprojekte](https://jobs.smartrecruiters.com/DreesSommerSE/744000167684969) | Leipzig +1 | 17 Dec |
+| Drees &amp; Sommer SE | [Werkstudent (w/m/d) Projektmanagement Infrastrukturprojekte](https://jobs.smartrecruiters.com/DreesSommerSE/744000167684969) | Leipzig | 17 Dec |
 | ecotel communication ag | [Werkstudent Sales Support (m/w/d) bis zu 20 Stunden/Woche](https://ecotel.jobs.personio.de/job/2940531) | Düsseldorf | 17 Dec |
 | iLOQ | [Working Student - Partner Marketing (m/f/d)](https://iloq.teamtailor.com/jobs/8901987-working-student-partner-marketing-m-f-d) | Düsseldorf, remote | 17 Dec |
 | INTENSE AG | [Werkstudent:in Finance (m/w/d)](https://intense-ag.jobs.personio.de/job/2940285) | Würzburg | 17 Dec |
@@ -528,6 +518,7 @@
 | Döhler GmbH | [Werkstudent (m/w/d) BU Freeze Dried Fruits - Produktmanagement](https://jobs.smartrecruiters.com/DohlerGmbH/744000167111179) | Darmstadt | 15 Dec |
 | Drees &amp; Sommer SE | [Werkstudent (w/m/d) IT-Systemadministration (IAM)](https://jobs.smartrecruiters.com/DreesSommerSE/744000167237536) | Stuttgart | 15 Dec |
 | Hanseatickids | [Werkstudent/in Human Ressources (m/w/d)](https://hanseatickids.jobs.personio.de/job/2937253) | Hamburg | 15 Dec |
+| HERO Software GmbH | [WerkstudentIn Projektassistenz &amp; Event Operation (w/m/d) - HEROCON 2027](https://apply.workable.com/j/742C6981C5) | Berlin | 15 Dec |
 | HKES GmbH | [Werkstudent/in Recht (m/w/d)](https://hkes-gmbh.jobs.personio.de/job/2936927) | Leipzig | 15 Dec |
 | METRO/MAKRO | [Werkstudent Global Internal Communications (all genders)](https://jobs.smartrecruiters.com/METROMAKRO/744000167208054) | Düsseldorf | 15 Dec |
 | Neura Robotics Gmbh | [Werkstudent (Mensch) Controlling &amp; Reporting](https://jobs.ashbyhq.com/neura-robotics-gmbh/d9bf3f16-a433-47bb-ab90-53b0f693cb8c) | Metzingen / Riederich | 15 Dec |
@@ -741,12 +732,3 @@
 | One Mobility | [Working Student (m/f/d) Catena-X Project Management &amp; Implementation](https://onemobility.recruitee.com/o/werkstudentin-mwd-catena-x-projektmanagement-implementierung) | Reutlingen | 26 Nov |
 | Proliance | [Werkstudent (m/w/d) Sales Development – SaaS / Datenschutz &amp; IT-Security](https://proliance.jobs.personio.com/job/2907355) | München | 26 Nov |
 | yfood Labs GmbH | [Werkstudent Sales DACH (m/w/d)](https://yfoodlabs.jobs.personio.de/job/2908064) | München | 26 Nov |
-| Avaloq | [Working Student - Tax Services (12 months)](https://jobs.smartrecruiters.com/Avaloq1/744000163659999) | Berlin +1 | 25 Nov |
-| BRL BOEGE ROHDE LUEBBEHUESEN Partnerschaft m… | [Werkstudent (m/w/d) Assistenz im Bau- und Immobilienrecht](https://brl.jobs.personio.de/job/2905504) | Berlin - Pariser Platz | 25 Nov |
-| Döhler GmbH | [Werkstudent (m/w/d) - Industrial IIoT](https://jobs.smartrecruiters.com/DohlerGmbH/744000163640189) | Darmstadt | 25 Nov |
-| Döhler GmbH | [Werkstudent (m/w/d) - Sustainability](https://jobs.smartrecruiters.com/DohlerGmbH/744000163639085) | Darmstadt | 25 Nov |
-| Drees &amp; Sommer SE | [Werkstudent (w/m/d) Architektur](https://jobs.smartrecruiters.com/DreesSommerSE/744000163621399) | München | 25 Nov |
-| GoodBytz GmbH | [Working Student \| Produktion &amp; Inbetriebnahme (all genders)](https://goodbytz.jobs.personio.de/job/2905196) | Hamburg | 25 Nov |
-| PlanOrg Health Services GmbH | [Werkstudent SAP Basis (m/w/d)](https://planorg.jobs.personio.de/job/2905987) | Jena | 25 Nov |
-| Se3 | [Design Working Student / Intern](https://jobs.ashbyhq.com/se3/ec3cdffe-3f5f-42df-9241-d9a0556d6e04) | Munich | 25 Nov |
-| Urban Heroes Hamburg GmbH | [Founder's Associate (m/w/d) – Werkstudent oder Duales Studium](https://urbanheroes.jobs.personio.de/job/2906120) | Hamburg | 25 Nov |

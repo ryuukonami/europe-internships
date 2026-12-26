@@ -1,6 +1,6 @@
 # Internships in Lithuania
 
-[← All countries](../README.md) · Updated 25 December 2026 · 5 roles posted in the last 30 days
+[← All countries](../README.md) · Updated 26 December 2026 · 5 roles posted in the last 30 days
 
 ## Internships (5)
 

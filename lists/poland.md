@@ -1,8 +1,8 @@
 # Internships in Poland
 
-[← All countries](../README.md) · Updated 25 December 2026 · 13 roles posted in the last 30 days
+[← All countries](../README.md) · Updated 26 December 2026 · 12 roles posted in the last 30 days
 
-## Internships (12)
+## Internships (11)
 
 | Company | Role | Where | Posted |
 |---|---|---|---|
@@ -17,7 +17,6 @@
 | Eurofins | [Internship in Group Internal Audit](https://jobs.smartrecruiters.com/Eurofins/744000165073157) | Katowice | 3 Dec |
 | Graphcore | [Cloud Software Engineering Intern](https://job-boards.greenhouse.io/graphcore/jobs/8959826002) | Gdańsk | 2 Dec |
 | Graphcore Early Careers | [Cloud Software Engineering Intern](https://job-boards.greenhouse.io/graphcore-early-careers/jobs/8959824002) | Gdańsk | 2 Dec |
-| Autorola Group Polska | [Internal Sales Intern - Autorola Marketplace](https://autorolapoland.teamtailor.com/jobs/8796743-internal-sales-intern-autorola-marketplace) | Warsaw | 25 Nov |
 
 ## Working student jobs (1)
 

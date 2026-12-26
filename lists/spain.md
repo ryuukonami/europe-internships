@@ -1,11 +1,12 @@
 # Internships in Spain
 
-[← All countries](../README.md) · Updated 25 December 2026 · 54 roles posted in the last 30 days
+[← All countries](../README.md) · Updated 26 December 2026 · 55 roles posted in the last 30 days
 
-## Internships (54)
+## Internships (55)
 
 | Company | Role | Where | Posted |
 |---|---|---|---|
+| Delivery Hero | [Category Management Intern](https://jobs.smartrecruiters.com/deliveryhero/744000168974089) | Madrid | 25 Dec |
 | ATOMS Careers page | [Internship – Real Estate Junior Analyst](https://job-boards.greenhouse.io/cssmerge/jobs/8998925002) | Madrid | 23 Dec |
 | Delivery Hero | [Intern Catalog Content Global HQ](https://jobs.smartrecruiters.com/deliveryhero/744000168722981) | Barcelona | 23 Dec |
 | Drees &amp; Sommer SE | [INTERNSHIP – Digital Portfolio Management (DPMO)](https://jobs.smartrecruiters.com/DreesSommerSE/744000168741409) | Málaga | 23 Dec |

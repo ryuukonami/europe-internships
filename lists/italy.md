@@ -1,8 +1,8 @@
 # Internships in Italy
 
-[← All countries](../README.md) · Updated 25 December 2026 · 51 roles posted in the last 30 days
+[← All countries](../README.md) · Updated 26 December 2026 · 48 roles posted in the last 30 days
 
-## Internships (51)
+## Internships (48)
 
 | Company | Role | Where | Posted |
 |---|---|---|---|
@@ -54,6 +54,3 @@
 | Treatwell | [Sales Development Representative - Stage](https://apply.workable.com/j/DEC1148F84) | Milan | 27 Nov |
 | Fideres | [Internship: Expression of Interest](https://job-boards.eu.greenhouse.io/fideres/jobs/5049601101) | London +3 | 26 Nov |
 | Max Mara Fashion Group | [Digital Marketing Specialist - Internship](https://jobs.smartrecruiters.com/MaxMaraFashionGroup/744000163824044) | Reggio Emilia | 26 Nov |
-| Eightsleep | [New Grad - Business Functions (internship)](https://jobs.ashbyhq.com/eightsleep/2db07e1f-ef43-4efa-852d-ac22b11426d0) | New York City +3 | 25 Nov |
-| Eightsleep | [New Grad - Engineering (internship)](https://jobs.ashbyhq.com/eightsleep/3291df7a-cf2b-45f4-af52-34f00065255a) | New York City +3 | 25 Nov |
-| SGS | [Customer Service - stage](https://jobs.smartrecruiters.com/SGS/744000163642039) | Milano | 25 Nov |

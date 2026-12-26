@@ -1,34 +1,34 @@
 # Internships in Europe
 
-**1,967 internships and working student jobs at 606 companies**, in every field, not only tech. All were posted in the last 30 days, 519 of them in the last 7.
+**1,910 internships and working student jobs at 595 companies**, in every field, not only tech. All were posted in the last 30 days, 380 of them in the last 7.
 
-Updated 25 December 2026. Every link goes to the company's own job page, and each job was open when it was last checked.
+Updated 26 December 2026. Every link goes to the company's own job page, and each job was open when it was last checked.
 
 ## Pick a list
 
-**By topic:** [Tech](lists/tech.md) (293) · [Titles in English](lists/english-titles.md) (654)
+**By topic:** [Tech](lists/tech.md) (291) · [Titles in English](lists/english-titles.md) (639)
 
 | Country | Internships | Working student jobs |
 |---|---|---|
-| [Germany](lists/germany.md) | 328 | 411 |
-| [France](lists/france.md) | 667 | 0 |
-| [Netherlands](lists/netherlands.md) | 156 | 22 |
-| [Spain](lists/spain.md) | 54 | 0 |
-| [United Kingdom](lists/united-kingdom.md) | 52 | 1 |
-| [Italy](lists/italy.md) | 51 | 0 |
-| [Switzerland](lists/switzerland.md) | 48 | 1 |
-| [Austria](lists/austria.md) | 42 | 4 |
+| [Germany](lists/germany.md) | 318 | 403 |
+| [France](lists/france.md) | 641 | 0 |
+| [Netherlands](lists/netherlands.md) | 151 | 22 |
+| [Spain](lists/spain.md) | 55 | 0 |
+| [United Kingdom](lists/united-kingdom.md) | 50 | 0 |
+| [Italy](lists/italy.md) | 48 | 0 |
+| [Switzerland](lists/switzerland.md) | 47 | 1 |
+| [Austria](lists/austria.md) | 42 | 3 |
 | [Belgium](lists/belgium.md) | 23 | 0 |
-| [Portugal](lists/portugal.md) | 22 | 0 |
+| [Portugal](lists/portugal.md) | 21 | 0 |
 | [Norway](lists/norway.md) | 15 | 0 |
-| [Poland](lists/poland.md) | 12 | 1 |
+| [Poland](lists/poland.md) | 11 | 1 |
 | [Romania](lists/romania.md) | 8 | 4 |
 | [Hungary](lists/hungary.md) | 12 | 0 |
 | [Ireland](lists/ireland.md) | 10 | 0 |
 | [Sweden](lists/sweden.md) | 6 | 1 |
+| [Luxembourg](lists/luxembourg.md) | 4 | 1 |
 | [Lithuania](lists/lithuania.md) | 5 | 0 |
 | [Czechia](lists/czechia.md) | 4 | 0 |
-| [Luxembourg](lists/luxembourg.md) | 3 | 1 |
 | [Finland](lists/finland.md) | 3 | 0 |
 | [Bulgaria](lists/bulgaria.md) | 3 | 0 |
 | [Denmark](lists/denmark.md) | 2 | 0 |
@@ -45,6 +45,10 @@ At most two per company. The country lists have everything.
 
 | Company | Role | Where | Posted |
 |---|---|---|---|
+| AccorCorpo | [Corporate Communications Intern F/M/X](https://jobs.smartrecruiters.com/AccorCorpo/744000168973599) | Issy-les-Moulineaux, France | 25 Dec |
+| Clera | [AI Engineering Intern](https://jobs.ashbyhq.com/Clera/dffbd50d-bd50-4a83-aa13-d36567d89c48) | Munich, Germany | 25 Dec |
+| Delivery Hero | [Category Management Intern](https://jobs.smartrecruiters.com/deliveryhero/744000168974089) | Madrid, Spain | 25 Dec |
+| Helical | [Operations Analyst - Internship](https://apply.workable.com/j/8D97280173) | Luxembourg, Luxembourg | 25 Dec |
 | AbbVie | [Stagiaire Assurance Qualité, Production – H/F (6 mois)](https://jobs.smartrecruiters.com/AbbVie/3743990017618406) | Annecy, France | 24 Dec |
 | ALTAREA | [Stage – Conseiller Commercial Immobilier – F/H](https://jobs.smartrecruiters.com/ALTAREA/744000168868639) | Paris, France | 24 Dec |
 | ALTAREA | [Stage Chargé(e) de Communication Digitale &amp; Formation F/H.](https://jobs.smartrecruiters.com/ALTAREA/744000168866370) | Paris, France | 24 Dec |
@@ -97,14 +101,10 @@ At most two per company. The country lists have everything.
 | Gerresheimer | [Werkstudent Backend-Entwicklung (m/w/d) – Digital Manufacturing &amp; IIoT](https://jobs.smartrecruiters.com/Gerresheimer/744000168724494) | Pfreimd, Germany | 23 Dec |
 | GetVocal AI | [AI Agent Engineer Intern - Portugal (Estágio IEFP)](https://apply.workable.com/j/42F79B2FE8) | Lisbon, Portugal | 23 Dec |
 | Hcompany | [Graduation Internship, Research Team (MSc, PhD)](https://jobs.ashbyhq.com/hcompany/b9eedcf9-d5cd-4ded-8fb3-86234c78f0b1) | Hybrid Paris, France | 23 Dec |
-| Hcompany | [Research Intern (PhD)](https://jobs.ashbyhq.com/hcompany/117be4d8-f8d9-4483-915d-55482f2280f1) | Hybrid London, United Kingdom | 23 Dec |
+| Hcompany | [Research Intern (PhD), Reinforcement Learning](https://jobs.ashbyhq.com/hcompany/68f79328-6531-4b87-aafa-bb0b860b344f) | Hybrid London, United Kingdom | 23 Dec |
 | HR Dpt. | [Werkstudent (m/w/d) IT, Digitalisierung &amp; KI](https://jobs.smartrecruiters.com/HRDpt/744000168710800) | Berlin, Germany | 23 Dec |
 | Ingérop | [Stage Chargé(e) d'études Sites et Sols Pollués](https://jobs.smartrecruiters.com/Ingrop/744000168698834) | Labege - Toulouse, France | 23 Dec |
 | Isar Aerospace SE | [Working Student - Accounting (m/f/d)](https://job-boards.eu.greenhouse.io/isaraerospace/jobs/5085613101) | Parsdorf, Germany | 23 Dec |
-| JYSK | [Prácticas en Administración de personal (Salary/Payroll)](https://jobs.smartrecruiters.com/JYSK/744000168727320) | Valencia, Spain | 23 Dec |
-| JYSK | [WERKSTUDENT/IN IM VERKAUF (M/W/D) - Ludwigshafen (18 Std)](https://jobs.smartrecruiters.com/JYSK/744000168713509) | Ludwigshafen am Rhein, Germany | 23 Dec |
-| Kings League | [Internship – Branded Content &amp; AI](https://kosmos.teamtailor.com/jobs/8940897-internship-branded-content-ai) | Barcelona, Spain | 23 Dec |
-| Kings League | [Internship – Broadcast AI &amp; Automation](https://kosmos.teamtailor.com/jobs/8940948-internship-broadcast-ai-automation) | Barcelona, Spain | 23 Dec |
 
 ## Good to know
 
